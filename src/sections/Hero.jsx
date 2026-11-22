@@ -378,7 +378,7 @@ const Hero = () => {
                             <div className="flex gap-1">
                                 <a
                                     className="mt-7 mb-[5rem] btn btn-primary"
-                                    href="/sweet-gallery"
+                                    href="/sweet-gallery/prenup#gallery-filters"
                                 >
                                     View Gallery
                                 </a>
