@@ -11,16 +11,16 @@ const PrenupGallery = ({ filter = "prenup" }) => {
             label: "Pre-Wedding",
             page: "#gallery-filters"
         },
-        {
-            key: "wedding",
-            label: "Wedding Day",
-            page: "/sweet-gallery/wedding-day"
-        },
-        {
-            key: "taken-by-guest",
-            label: "Guest Photos",
-            page: "/sweet-gallery/guest-photos"
-        }
+        // {
+        //     key: "wedding",
+        //     label: "Wedding Day",
+        //     page: "/sweet-gallery/wedding-day"
+        // },
+        // {
+        //     key: "taken-by-guest",
+        //     label: "Guest Photos",
+        //     page: "/sweet-gallery/guest-photos"
+        // }
     ];
 
     // Pagination settings
@@ -74,7 +74,7 @@ const PrenupGallery = ({ filter = "prenup" }) => {
             </div>
 
             {/* Scroll Indicator */}
-            <div className="flex items-center">
+            {/* <div className="flex items-center">
                 <svg
                     xmlns="http://www.w3.org/2000/svg"
                     fill="none"
@@ -90,7 +90,7 @@ const PrenupGallery = ({ filter = "prenup" }) => {
                     />
                 </svg>
                 <p className="text-xs mt-1">Scroll Right</p>
-            </div>
+            </div> */}
 
             {/* Image Gallery */}
             <div className="wi-gallery-images gap-1 mt-5 grid grid-cols-3 justify-center items-start">
