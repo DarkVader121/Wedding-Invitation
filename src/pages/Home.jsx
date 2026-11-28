@@ -14,8 +14,9 @@ const Home = () => {
         <Details />
         
         <DressCode />
-        <FullImageSection3 />
         <Guest />
+        <FullImageSection3 />
+      
         {/* <FullImageSection2 /> */}
         <Entourage/>
         <MessageToGuest />
