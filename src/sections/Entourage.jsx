@@ -4,7 +4,7 @@ import {GroomBrideParents} from '../sections'
 const Entourage = () => {
     return (
         <>
-            <section className='!pb-0'>
+            <section className='!py-0'>
                 <div className="image-container">
                     <div className="image-wrapper">
                        <img

@@ -6,10 +6,10 @@ const FullImageSection3 = () => {
 
     return (
         <>
-            <section>
-           <img src={image1} className="h-[300px] w-full object-cover" />
-<img src={image2} className="h-[300px] w-full object-cover" />
-<img src={image3} className="h-[300px] w-full object-cover" />
+            <section className='!pb-0'>
+            <img src={image1} className="h-[300px] w-full object-cover" />
+            <img src={image2} className="h-[300px] w-full object-cover" />
+            <img src={image3} className="h-[300px] w-full object-cover" />
             </section>
       </>
     );
