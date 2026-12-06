@@ -104,8 +104,10 @@
     { "id": 61, "name": "Ms. Dianna Marie C. Padenal", "type": "Female Peer Principal Sponsors", "short-description": "" },
     { "id": 64, "name": "Mrs. Angelica L. Hampac", "type": "Female Peer Principal Sponsors", "short-description": "" },
     { "id": 65, "name": "Mrs. Alyssa Fe H. Ayop", "type": "Female Peer Principal Sponsors", "short-description": "" },
-    { "id": 65, "name": "Mrs. Alyssa Fe H. Ayop", "type": "Female Peer Principal Sponsors", "short-description": "" },
+
     { "id": 65, "name": "Mrs. Mary Ann Joy Liray ", "type": "Female Peer Principal Sponsors", "short-description": "" },
+    { "id": 65, "name": "Mrs. Filipinas C. Palma", "type": "Female Peer Principal Sponsors", "short-description": "" },
+
     { "id": 66, "name": "Mrs. Aimee Joy R. Salaum", "type": "Female Peer Principal Sponsors", "short-description": "" },
     { "id": 66, "name": "Mrs. Phoebe L. Cabalit", "type": "Female Peer Principal Sponsors", "short-description": "" },
 
@@ -249,24 +251,24 @@
         "type": "CHOIR",
         "short-description": "Gentle"
     },
-{
-    "id": 106,
-    "name": "Mr. Paul Garret C. Lacsi",
-    "type": "Offertory Candle",
-    "short-description": "Gentle"
-},
-{
-    "id": 107,
-    "name": "Ms. Christine Iffy C. Lacsi",
-    "type": "Offertory Candle",
-    "short-description": "Gentle"
-},
-{
-    "id": 108,
-    "name": "Mr. Ted Nuez",
-    "type": "Offertory Flowers",
-    "short-description": "Gentle"
-},
+    {
+        "id": 106,
+        "name": "Mr. Paul Garret C. Lacsi",
+        "type": "Offertory Candle",
+        "short-description": "Gentle"
+    },
+    {
+        "id": 107,
+        "name": "Ms. Christine Iffy C. Lacsi",
+        "type": "Offertory Candle",
+        "short-description": "Gentle"
+    },
+    {
+        "id": 108,
+        "name": "Mr. Ted Nuez",
+        "type": "Offertory Flowers",
+        "short-description": "Gentle"
+    },
 {
     "id": 109,
     "name": "Mrs. Flordelyn C. Nuez",
