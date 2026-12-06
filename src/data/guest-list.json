@@ -64,6 +64,7 @@
     { "id": 26, "name": "Mr. Ernesto C. Besinga", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 26, "name": "Mr. Adelo C. Caiña", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 26, "name": "Engr. Manolito M. Silagan", "type": "Male Principal Sponsors", "short-description": "Honored" },
+    { "id": 26, "name": "Mr. Ramon Araneta", "type": "Male Principal Sponsors", "short-description": "Honored" },
 
     { "id": 26, "name": "Mrs. Marilou P. Cagas", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 27, "name": "Mrs. Alice R. Virtudazo", "type": "Female Principal Sponsors", "short-description": "Honored" },
@@ -78,11 +79,12 @@
     { "id": 35, "name": "Mrs. Emerenciana Caga-anan", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 36, "name": "Mrs. Milagros Pagud", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 37, "name": "Mrs. Mercy Arot", "type": "Female Principal Sponsors", "short-description": "Honored" },
-    { "id": 38, "name": "Dra. Geve Mariae C. Tagapolot", "type": "Female Principal Sponsors", "short-description": "Honored" },
+    { "id": 38, "name": "Dr. Geve Mariae C. Tagapolot", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 41, "name": "Mrs. Emelia F. Cagaanan", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 39, "name": "Mrs. Elisa C. Coffin", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 41, "name": "Mrs. Asuncion B. Caiña", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 39, "name": "Mrs. Resurecion W. Silagan", "type": "Female Principal Sponsors", "short-description": "Honored" },
+    { "id": 39, "name": "Mrs. Ma. Josefina Araneta", "type": "Female Principal Sponsors", "short-description": "Honored" },
 
     
     { "id": 50, "name": "Mr. Gabriel Petersen", "type": "Male Peer Principal Sponsors", "short-description": "" },
@@ -120,7 +122,7 @@
     },
     {
         "id": 80,
-        "name": "Ms. Dreams Jesther Cagas",
+        "name": "Ms. Dreams Jesther L. Cagas",
         "type": "maid of honor",
         "short-description": "Precious"
     },
@@ -164,7 +166,7 @@
     {"id":83,"name":"Mr. Andy B. Lapac","type":"groomsmen","short-description":"Loyal"},
     {"id":84,"name":"Mr. Fergus Harry Lubay","type":"groomsmen","short-description":"Loyal"},
     {"id":85,"name":"Mr. Jeavon Anthony B. Rosco","type":"groomsmen","short-description":"Loyal"},
-    {"id":86,"name":"Mr. Adrian Matthew P. Abellar","type":"groomsmen","short-description":"Loyal"},
+    {"id":86,"name":"Mr. Jesfrancis L. Acedillo","type":"groomsmen","short-description":"Loyal"},
     {"id":87,"name":"Mr. Marek Andre P. Efondol","type":"groomsmen","short-description":"Loyal"},
 
     {"id":88,"name":"Dr. Dixie Joice L. Amatong","type":"bridesmaids","short-description":"Loyal"},
