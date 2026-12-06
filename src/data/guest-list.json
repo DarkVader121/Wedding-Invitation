@@ -25,7 +25,7 @@
     },
     {
         "id": 6,
-        "name": "Mr. Florencio L. Cagas  +",
+        "name": "Mr. Florencio L. Cagas  †",
         "type": "Bride’s parents",
         "short-description": "Loving"
     },
@@ -53,19 +53,17 @@
     { "id": 10, "name": "Atty. Tammy I. Relampagos", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 11, "name": "Engr. Julius Jumang-it", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 12, "name": "Mr. Gil Cabalit", "type": "Male Principal Sponsors", "short-description": "Honored" },
-    { "id": 13, "name": "TBD 1", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 14, "name": "Mr. Jovenal Cagas", "type": "Male Principal Sponsors", "short-description": "Honored" },
+    { "id": 14.1, "name": "Mr. Silverio B. Caga-anan", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 15, "name": "Hon. Arturo Jed Piollo II", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 16, "name": "Mr. Jason Caga-anan", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 17, "name": "Mr. Samuel Pagud", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 18, "name": "Mr. Gerry Arot", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 19, "name": "Engr. Humprey Ariel Tagapolot", "type": "Male Principal Sponsors", "short-description": "Honored" },
-    { "id": 20, "name": "TBD 2", "type": "Male Principal Sponsors", "short-description": "Honored" },
-    { "id": 21, "name": "Dr. Manuel Caga-anan", "type": "Male Principal Sponsors", "short-description": "Honored" },
-    { "id": 22, "name": "Mr. Primitivo Palma Jr.", "type": "Male Principal Sponsors", "short-description": "Honored" },
-    { "id": 23, "name": "Mr. Carlos Caga-anan", "type": "Male Principal Sponsors", "short-description": "Honored" },
-    { "id": 24, "name": "Mr. Santos Lagria", "type": "Male Principal Sponsors", "short-description": "Honored" },
-    { "id": 25, "name": "Mr. Manolito Efondol", "type": "Male Principal Sponsors", "short-description": "Honored" },
+    { "id": 21, "name": "Dr. Carlos Cagaanan", "type": "Male Principal Sponsors", "short-description": "Honored" },
+    { "id": 26, "name": "Mr. Ernesto C. Besinga", "type": "Male Principal Sponsors", "short-description": "Honored" },
+    { "id": 26, "name": "Mr. Adelo C. Caiña", "type": "Male Principal Sponsors", "short-description": "Honored" },
+    { "id": 26, "name": "Engr. Manolito M. Silagan", "type": "Male Principal Sponsors", "short-description": "Honored" },
 
     { "id": 26, "name": "Mrs. Marilou P. Cagas", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 27, "name": "Mrs. Alice R. Virtudazo", "type": "Female Principal Sponsors", "short-description": "Honored" },
@@ -73,42 +71,43 @@
     { "id": 29, "name": "Mrs. Nisa P. Relampagos", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 30, "name": "Mrs. Hannah M. Jumang-it", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 31, "name": "Mrs. Patricia C. Cabalit", "type": "Female Principal Sponsors", "short-description": "Honored" },
-    { "id": 32, "name": "Mrs. Alma R. Lingo", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 33, "name": "Mrs. Visitacion Cagas", "type": "Female Principal Sponsors", "short-description": "Honored" },
+    { "id": 33.1, "name": "Mrs. Rosa Caga-anan ", "type": "Female Principal Sponsors", "short-description": "Honored" },
+   
     { "id": 34, "name": "Atty. Filipina Piollo", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 35, "name": "Mrs. Emerenciana Caga-anan", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 36, "name": "Mrs. Milagros Pagud", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 37, "name": "Mrs. Mercy Arot", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 38, "name": "Dra. Geve Mariae C. Tagapolot", "type": "Female Principal Sponsors", "short-description": "Honored" },
+    { "id": 41, "name": "Mrs. Emelia F. Cagaanan", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 39, "name": "Mrs. Elisa C. Coffin", "type": "Female Principal Sponsors", "short-description": "Honored" },
-    { "id": 40, "name": "Dra. Candelaria Caga-anan", "type": "Female Principal Sponsors", "short-description": "Honored" },
-    { "id": 41, "name": "Mrs. Lilia C. Palma", "type": "Female Principal Sponsors", "short-description": "Honored" },
-    { "id": 42, "name": "Mrs. Emelia F. Caga-anan", "type": "Female Principal Sponsors", "short-description": "Honored" },
-    { "id": 43, "name": "Mrs. Melagros L. Lagria", "type": "Female Principal Sponsors", "short-description": "Honored" },
-    { "id": 44, "name": "Mrs. Geraldine P. Efondol", "type": "Female Principal Sponsors", "short-description": "Honored" },
-    { "id": 45, "name": "Mrs. Myrna C. Romualdo", "type": "Female Principal Sponsors", "short-description": "Honored" },
-    { "id": 46, "name": "Mrs. Marmila L. Balagosa", "type": "Female Principal Sponsors", "short-description": "Honored" },
+    { "id": 41, "name": "Mrs. Asuncion B. Caiña", "type": "Female Principal Sponsors", "short-description": "Honored" },
+    { "id": 39, "name": "Mrs. Resurecion W. Silagan", "type": "Female Principal Sponsors", "short-description": "Honored" },
 
-    { "id": 48, "name": "Mr. Bryan Vedar", "type": "Male Peer Principal Sponsors", "short-description": "" },
-    { "id": 49, "name": "Mr. Mark Anthony Caga-anan", "type": "Male Peer Principal Sponsors", "short-description": "" },
+    
     { "id": 50, "name": "Mr. Gabriel Petersen", "type": "Male Peer Principal Sponsors", "short-description": "" },
-    { "id": 51, "name": "Mr. Aristotle C. Romualdo", "type": "Male Peer Principal Sponsors", "short-description": "" },
-    { "id": 52, "name": "Mr. Christopher Alde", "type": "Male Peer Principal Sponsors", "short-description": "" },
     { "id": 53, "name": "Mr. Prince Leo B. Hampac", "type": "Male Peer Principal Sponsors", "short-description": "" },
     { "id": 54, "name": "Mr. Frian Paul A. Ayop", "type": "Male Peer Principal Sponsors", "short-description": "" },
+    { "id": 51, "name": "Mr. Godfrey Liray", "type": "Male Peer Principal Sponsors", "short-description": "" },
+    { "id": 52, "name": "Mr. Nino Rey Palma", "type": "Male Peer Principal Sponsors", "short-description": "" },
+
     { "id": 55, "name": "Mr. Manuel Viktor F. Salaum", "type": "Male Peer Principal Sponsors", "short-description": "" },
+    { "id": 55, "name": "Mr. George Paul Cabalit", "type": "Male Peer Principal Sponsors", "short-description": "" },
+
+    
     { "id": 56, "name": "Mr. Angel Joshua L. Cagas", "type": "Male Peer Principal Sponsors", "short-description": "" },
     { "id": 57, "name": "Mr. Christian Jay L. Cagas", "type": "Male Peer Principal Sponsors", "short-description": "" },
     { "id": 58, "name": "Engr. Ma. Janadel L. Cagas", "type": "Male Peer Principal Sponsors", "short-description": "" },
 
-    { "id": 59, "name": "Mrs. Jade P. Vedar", "type": "Female Peer Principal Sponsors", "short-description": "" },
-    { "id": 60, "name": "Mrs. Thessa Caga-aanan", "type": "Female Peer Principal Sponsors", "short-description": "" },
     { "id": 61, "name": "Ms. Dianna Marie C. Padenal", "type": "Female Peer Principal Sponsors", "short-description": "" },
-    { "id": 62, "name": "Mrs. Rhodora Romualdo", "type": "Female Peer Principal Sponsors", "short-description": "" },
-    { "id": 63, "name": "Mrs. Charity R. Alde", "type": "Female Peer Principal Sponsors", "short-description": "" },
     { "id": 64, "name": "Mrs. Angelica L. Hampac", "type": "Female Peer Principal Sponsors", "short-description": "" },
     { "id": 65, "name": "Mrs. Alyssa Fe H. Ayop", "type": "Female Peer Principal Sponsors", "short-description": "" },
+    { "id": 65, "name": "Mrs. Alyssa Fe H. Ayop", "type": "Female Peer Principal Sponsors", "short-description": "" },
+    { "id": 65, "name": "Mrs. Mary Ann Joy Liray ", "type": "Female Peer Principal Sponsors", "short-description": "" },
     { "id": 66, "name": "Mrs. Aimee Joy R. Salaum", "type": "Female Peer Principal Sponsors", "short-description": "" },
+    { "id": 66, "name": "Mrs. Phoebe L. Cabalit", "type": "Female Peer Principal Sponsors", "short-description": "" },
+
+    
     { "id": 67, "name": "Mrs. Stella Marie R. Cagas", "type": "Female Peer Principal Sponsors", "short-description": "" },
     { "id": 68, "name": "Mrs. Christiannae P. Cagas", "type": "Female Peer Principal Sponsors", "short-description": "" },
     { "id": 69, "name": "Mrs. Marian G. Langitan", "type": "Female Peer Principal Sponsors", "short-description": "" },
@@ -134,7 +133,7 @@
     },
     {
         "id": 81,
-        "name": "Mrs. Marianee Farah Cagas",
+        "name": "Mrs. Marianee Farah Lubay",
         "type": "veil",
         "short-description": "Chosen"
     },
@@ -232,31 +231,31 @@
     },
     {
         "id": 103,
-        "name": "TBD",
+        "name": "Mrs. Charity R. Alde",
         "type": "Prayers of the Faithful",
         "short-description": "Gentle"
     },
     {
         "id": 104,
-        "name": "Mrs. Maxine May H. Zimmerman",
+        "name": "Ms. Valerie W. Silagan",
         "type": "Commentator",
         "short-description": "Gentle"
     },
     {
         "id": 105,
-        "name": "Lila Grand Choir",
+        "name": "SAV-Choir",
         "type": "CHOIR",
         "short-description": "Gentle"
     },
 {
     "id": 106,
-    "name": "Mr. George Paul Cabalit",
+    "name": "Mr. Paul Garret C. Lacsi",
     "type": "Offertory Candle",
     "short-description": "Gentle"
 },
 {
     "id": 107,
-    "name": "Mrs. Phoebe L. Cabalit",
+    "name": "Mrs. Christine Iffy C. Lacsi",
     "type": "Offertory Candle",
     "short-description": "Gentle"
 },
@@ -286,16 +285,14 @@
 },
 {
     "id": 112,
-    "name": "Mr. Godfrey Liray",
+    "name": "Mr. Dan John Cholo A. Alido",
     "type": "Host & Wine",
     "short-description": "Gentle"
 },
 {
     "id": 113,
-    "name": "Ms. Joy L. Liray",
+    "name": "Ms. Janice C. Abalos",
     "type": "Host & Wine",
     "short-description": "Gentle"
 }
-
-
 ]
