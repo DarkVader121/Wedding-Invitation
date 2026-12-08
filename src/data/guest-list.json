@@ -65,6 +65,7 @@
     { "id": 26, "name": "Mr. Adelo C. Caiña", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 26, "name": "Engr. Manolito M. Silagan", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 26, "name": "Mr. Ramon Araneta", "type": "Male Principal Sponsors", "short-description": "Honored" },
+    { "id": 26, "name": "Mr. Emmanuel Tima-an Tagud", "type": "Male Principal Sponsors", "short-description": "Honored" },
 
     { "id": 26, "name": "Mrs. Marilou P. Cagas", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 27, "name": "Mrs. Alice R. Virtudazo", "type": "Female Principal Sponsors", "short-description": "Honored" },
@@ -85,7 +86,7 @@
     { "id": 41, "name": "Mrs. Asuncion B. Caiña", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 39, "name": "Mrs. Resurecion W. Silagan", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 39, "name": "Mrs. Ma. Josefina Araneta", "type": "Female Principal Sponsors", "short-description": "Honored" },
-
+    { "id": 39, "name": "Mrs. Rosalyn Besinga Tagud", "type": "Female Principal Sponsors", "short-description": "Honored" },
     
     { "id": 50, "name": "Mr. Gabriel Petersen", "type": "Male Peer Principal Sponsors", "short-description": "" },
     { "id": 53, "name": "Mr. Prince Leo B. Hampac", "type": "Male Peer Principal Sponsors", "short-description": "" },
@@ -217,7 +218,7 @@
     },
     {
         "id": 102,
-        "name": "Ms. Desiree Faith R. Lingo",
+        "name": "Ms. Marielle Valerie Niña W. Silagan",
         "type": "First Reading",
         "short-description": "Gentle"
     },
@@ -235,13 +236,13 @@
     },
     {
         "id": 103,
-        "name": "Mrs. Charity R. Alde",
+        "name": "Ms. Desiree Faith R. Lingo",
         "type": "Prayers of the Faithful",
         "short-description": "Gentle"
     },
     {
         "id": 104,
-        "name": "Ms. Valerie W. Silagan",
+        "name": "Mrs. Charity R. Alde",
         "type": "Commentator",
         "short-description": "Gentle"
     },
