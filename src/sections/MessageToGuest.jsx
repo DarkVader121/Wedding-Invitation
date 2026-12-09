@@ -52,7 +52,7 @@ const MessageToGuest = () => {
                         <br />  <br />
                     <div className="wi-title-container pt-7">
                         <h3>Capture</h3>
-                        <p> Memories!</p>
+                        <p>Memories</p>
                     </div>
                     <p>Help us capture our special day! Simply tap the camera icon at the top-left of our invitation to share your photos with us.</p> 
                 </div>

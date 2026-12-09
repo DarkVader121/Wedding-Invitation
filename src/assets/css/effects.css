@@ -21,3 +21,17 @@
         transform: scale(2);
     }
 }
+
+.pulse-effect-small {
+    color: #ffffff;
+    animation: pulse-small 3s ease-in-out infinite;
+}
+
+@keyframes pulse-small {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.5);
+    }
+}
