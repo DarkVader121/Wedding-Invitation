@@ -195,7 +195,7 @@ const Hero = () => {
                 <div className="text-wrapper !pt-[1.7rem] flex justify-center gap-10">
                     <div className='h-[auto] absolute left-0'>
                         <a
-                        className="btn btn-primary ms-5 pulse-effect "
+                        className="btn btn-primary ms-7 pulse-effect "
                         onClick={() => setIsOpen(true)}
                         style={{ backgroundColor: "#ffffff" }}
                     >
