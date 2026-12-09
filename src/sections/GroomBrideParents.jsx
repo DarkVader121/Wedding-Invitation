@@ -247,11 +247,12 @@ const GroomBrideParents = () => {
                            
                         </div>
                         {/* ringBearerInfo */}
-                        <div>
+                        <div className="flex flex-col items-center">
                             <div className="wi-title-container-info !items-center mt-7">
                                 <p className="!ms-0" >{ringBearerInfo[0].type}</p>
                             </div>
                             <p className="mt-[-7px]">{ringBearerInfo[0].name}</p>
+                             <p className="mt-[-7px]">{ringBearerInfo[1].name}</p>
                         </div>
 
                         {/* coinBearerInfo */}

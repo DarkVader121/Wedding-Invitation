@@ -46,7 +46,15 @@ const MessageToGuest = () => {
                         <h3>Special</h3>
                         <p>Note on Gifts</p>
                     </div>
-                    <p>Your presence on our special day is truly the greatest gift we could ask for. Should you wish to bless us with a gift, a monetary contribution toward our future together would be sincerely appreciated.</p>
+                    <p>
+                        Your presence on our special day is truly the greatest gift we could ask for. Should you wish to bless us with a gift, a monetary contribution toward our future together would be sincerely appreciated. 
+                    </p>
+                        <br />  <br />
+                    <div className="wi-title-container pt-7">
+                        <h3>Capture</h3>
+                        <p> Memories!</p>
+                    </div>
+                    <p>Help us capture our special day! Simply tap the camera icon at the top-left of our invitation to share your photos with us.</p> 
                 </div>
             </div>
 

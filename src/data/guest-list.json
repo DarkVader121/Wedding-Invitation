@@ -55,17 +55,17 @@
     { "id": 12, "name": "Mr. Gil Cabalit", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 14, "name": "Mr. Jovenal Cagas", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 14.1, "name": "Mr. Silverio B. Caga-anan", "type": "Male Principal Sponsors", "short-description": "Honored" },
-    { "id": 15, "name": "Hon. Arturo Jed Piollo II", "type": "Male Principal Sponsors", "short-description": "Honored" },
+    { "id": 15, "name": "Atty. Arturo Jed Piollo II", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 16, "name": "Mr. Jason Caga-anan", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 17, "name": "Mr. Samuel Pagud", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 18, "name": "Mr. Gerry Arot", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 19, "name": "Engr. Humprey Ariel Tagapolot", "type": "Male Principal Sponsors", "short-description": "Honored" },
-    { "id": 21, "name": "Dr. Carlos Cagaanan", "type": "Male Principal Sponsors", "short-description": "Honored" },
+    { "id": 21, "name": "Mr. Carlos Cagaanan", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 26, "name": "Mr. Ernesto C. Besinga", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 26, "name": "Mr. Adelo C. Caiña", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 26, "name": "Engr. Manolito M. Silagan", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 26, "name": "Mr. Ramon Araneta", "type": "Male Principal Sponsors", "short-description": "Honored" },
-    { "id": 26, "name": "Mr. Emmanuel Tima-an Tagud", "type": "Male Principal Sponsors", "short-description": "Honored" },
+    { "id": 26, "name": "Mr. Emmanuel T. Tagud", "type": "Male Principal Sponsors", "short-description": "Honored" },
 
     { "id": 26, "name": "Mrs. Marilou P. Cagas", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 27, "name": "Mrs. Alice R. Virtudazo", "type": "Female Principal Sponsors", "short-description": "Honored" },
@@ -86,7 +86,7 @@
     { "id": 41, "name": "Mrs. Asuncion B. Caiña", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 39, "name": "Mrs. Resurecion W. Silagan", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 39, "name": "Mrs. Ma. Josefina Araneta", "type": "Female Principal Sponsors", "short-description": "Honored" },
-    { "id": 39, "name": "Mrs. Rosalyn Besinga Tagud", "type": "Female Principal Sponsors", "short-description": "Honored" },
+    { "id": 39, "name": "Mrs. Rosalyn B. Tagud", "type": "Female Principal Sponsors", "short-description": "Honored" },
     
     { "id": 50, "name": "Mr. Gabriel Petersen", "type": "Male Peer Principal Sponsors", "short-description": "" },
     { "id": 53, "name": "Mr. Prince Leo B. Hampac", "type": "Male Peer Principal Sponsors", "short-description": "" },
@@ -107,7 +107,7 @@
     { "id": 65, "name": "Mrs. Alyssa Fe H. Ayop", "type": "Female Peer Principal Sponsors", "short-description": "" },
 
     { "id": 65, "name": "Mrs. Mary Ann Joy Liray ", "type": "Female Peer Principal Sponsors", "short-description": "" },
-    { "id": 65, "name": "Mrs. Filipinas C. Palma", "type": "Female Peer Principal Sponsors", "short-description": "" },
+    { "id": 65, "name": "Mrs. Pilipinas C. Palma", "type": "Female Peer Principal Sponsors", "short-description": "" },
 
     { "id": 66, "name": "Mrs. Aimee Joy R. Salaum", "type": "Female Peer Principal Sponsors", "short-description": "" },
     { "id": 66, "name": "Mrs. Phoebe L. Cabalit", "type": "Female Peer Principal Sponsors", "short-description": "" },
@@ -138,7 +138,7 @@
     },
     {
         "id": 81,
-        "name": "Mrs. Marianee Farah Lubay",
+        "name": "Ms. Marianee Farah Lubay",
         "type": "veil",
         "short-description": "Chosen"
     },
@@ -181,6 +181,12 @@
     {
         "id": 97,
         "name": "Christof Jeshua P. Cagas",
+        "type": "ring bearer",
+        "short-description": "Adorable"
+    },
+    {
+        "id": 97,
+        "name": "Dio Gadriel Lingo",
         "type": "ring bearer",
         "short-description": "Adorable"
     },
@@ -266,7 +272,7 @@
     },
     {
         "id": 108,
-        "name": "Mr. Ted Nuez",
+        "name": "Mr. Erwin Ted Nuez",
         "type": "Offertory Flowers",
         "short-description": "Gentle"
     },

@@ -20,7 +20,7 @@ const Home = () => {
         {/* <FullImageSection2 /> */}
         <Entourage/>
         <MessageToGuest />
-         <FullImageSection2 />
+        <FullImageSection2 />
         <GoogleMaps />
         <Footer />
       </>
