@@ -62,8 +62,6 @@
     { "id": 19, "name": "Engr. Humprey Ariel Tagapolot", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 21, "name": "Mr. Carlos Cagaanan", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 26, "name": "Mr. Ernesto C. Besinga", "type": "Male Principal Sponsors", "short-description": "Honored" },
-    { "id": 26, "name": "Mr. Adelo C. Caiña", "type": "Male Principal Sponsors", "short-description": "Honored" },
-    { "id": 26, "name": "Engr. Manolito M. Silagan", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 26, "name": "Mr. Ramon Araneta", "type": "Male Principal Sponsors", "short-description": "Honored" },
     { "id": 26, "name": "Mr. Emmanuel T. Tagud", "type": "Male Principal Sponsors", "short-description": "Honored" },
 
@@ -83,8 +81,6 @@
     { "id": 38, "name": "Dr. Geve Mariae C. Tagapolot", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 41, "name": "Mrs. Emelia F. Cagaanan", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 39, "name": "Mrs. Elisa C. Coffin", "type": "Female Principal Sponsors", "short-description": "Honored" },
-    { "id": 41, "name": "Mrs. Asuncion B. Caiña", "type": "Female Principal Sponsors", "short-description": "Honored" },
-    { "id": 39, "name": "Mrs. Resurecion W. Silagan", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 39, "name": "Mrs. Ma. Josefina Araneta", "type": "Female Principal Sponsors", "short-description": "Honored" },
     { "id": 39, "name": "Mrs. Rosalyn B. Tagud", "type": "Female Principal Sponsors", "short-description": "Honored" },
     
@@ -192,7 +188,7 @@
     },
     {
         "id": 98,
-        "name": "Koa Antonio Lingo",
+        "name": "Koa Antonio De Leon",
         "type": "coin bearer",
         "short-description": "Charming"
     },
