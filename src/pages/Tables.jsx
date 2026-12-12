@@ -7,9 +7,8 @@ const Tables = () => {
             <img src={Background} alt="Tables" className="w-full" />
             <div className="container">
                 <h1 className="text-4xl font-subtitle mt-5">Find your table</h1>
-                                   <form onSubmit={(e) => e.preventDefault()}>
+                    <form onSubmit={(e) => e.preventDefault()}>
                         <div className="flex mt-5">
-                       
                             <input
                                 id="loginEmail"
                                 type="text"
