@@ -1,6 +1,24 @@
 import Background from '../assets/images/background/tables.jpeg';
+import { getGuests, getGuestsByName } from '../services/guestService';
+import { useState, useEffect } from 'react';
 
 const Tables = () => {
+
+const [searchInput, setSearchInput] = useState('');
+const [searchName, setSearchName] = useState('');
+
+    const guests = searchName.trim()
+        ? getGuestsByName(searchName)
+        : getGuests().slice(0, 5);
+
+
+    useEffect(() => {
+        const timer = setTimeout(() => {
+            setSearchName(searchInput);
+        }, 777);
+
+        return () => clearTimeout(timer);
+    }, [searchInput]);
     return (
         <>
             <img src={Background} alt="Tables" className="w-full" />
@@ -10,13 +28,15 @@ const Tables = () => {
                     Find your Table
                 </h1>
 
-                <form>
+                 <form onSubmit={(e) => e.preventDefault()}>
                     <div className="flex mt-5">
                         <input
                             id="loginEmail"
                             type="text"
                             placeholder="Search by Name..."
                             className="form-control ps-5"
+                            value={searchInput}
+                            onChange={(e) => setSearchInput(e.target.value)}
                         />
                     </div>
                 </form>
@@ -25,12 +45,18 @@ const Tables = () => {
                    Suggestions:
                 </p>
 
-                <ul className="text-center">
-                    <li class="active-state">Erron John C. Lapac - Groom</li>
-                    <li class="active-state">Erron John C. Lapac - Groom</li>
-                    <li class="active-state">Erron John C. Lapac - Groom</li>
-                    <li class="active-state">Erron John C. Lapac - Groom</li>
-                    <li class="active-state">Erron John C. Lapac - Groom</li>
+               <ul className="text-center">
+                    {guests.length > 0 ? (
+                        guests.map((guest) => (
+                            <li key={guest.id} className="active-state">
+                                {guest.name} - {guest.type}
+                            </li>
+                        ))
+                    ) : (
+                        <li className="text-gray-500">
+                            No guests found.
+                        </li>
+                    )}
                 </ul>
                 <br />
                 <br />

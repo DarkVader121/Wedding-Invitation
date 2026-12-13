@@ -9,7 +9,7 @@ const GroomBrideParents = () => {
     const malePrincipalInfo = getGuestsByType("Male Principal Sponsors");
     const femalePeerPrincipalInfo = getGuestsByType("Female Peer Principal Sponsors");
     const malePeerPrincipalInfo = getGuestsByType("Male Peer Principal Sponsors");
-    const bestmanInfo = getGuestsByType("bestman");
+    const bestmanInfo = getGuestsByType("Bestman");
     const maidOfHonorInfo = getGuestsByType("maid of honor");
     const veilInfo = getGuestsByType("veil");
     const chordInfo = getGuestsByType("chord");

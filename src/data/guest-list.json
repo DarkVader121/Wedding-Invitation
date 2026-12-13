@@ -2,13 +2,13 @@
     {
         "id": 1,
         "name": "Erron John C. Lapac",
-        "type": "groom",
+        "type": "Groom",
         "short-description": "radiant"
     },
     {
         "id": 2,
         "name": "Deakin Jesha L. Cagas",
-        "type": "bride",
+        "type": "Bride",
         "short-description": "graceful"
     },
     {
@@ -116,7 +116,7 @@
     {
         "id": 79,
         "name": "Mr. Troy R. Besinga",
-        "type": "bestman",
+        "type": "Bestman",
         "short-description": "Genuine"
     },
     {
