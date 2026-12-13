@@ -2,7 +2,7 @@ import { getGuestsByType } from "../services/guestService";
 
 
 const MalePrincipal = () => {
- const femalePrincipalInfo = getGuestsByType("Female Principal Sponsors");
+ const femalePrincipalInfo = getGuestsByType("Female Principal Sponsor");
     return (
         <>
             <section>

@@ -3,12 +3,12 @@ import { getGuestsByType } from "../services/guestService";
 
 const EntourageList = () => {
     const bestmanInfo = getGuestsByType("bestman");
-    const maidOfHonorInfo = getGuestsByType("maid of honor");
-    const veilInfo = getGuestsByType("veil");
-    const chordInfo = getGuestsByType("chord");
-    const candleInfo = getGuestsByType("candle");
-    const groomsmen = getGuestsByType("groomsmen");
-    const bridesmaids = getGuestsByType("bridesmaids");
+    const maidOfHonorInfo = getGuestsByType("Maid of Honor");
+    const veilInfo = getGuestsByType("Veil");
+    const chordInfo = getGuestsByType("Chord");
+    const candleInfo = getGuestsByType("Candle");
+    const Groomsmen = getGuestsByType("Groomsmen");
+    const Bridesmaid = getGuestsByType("Bridesmaid");
     
     return (
         <>
@@ -59,20 +59,20 @@ const EntourageList = () => {
 
 
                         <div className="wi-title-container-info mt-7">
-                            <h3>{groomsmen[0]["short-description"]}</h3>
-                            <p>{groomsmen[0].type}</p>
+                            <h3>{Groomsmen[0]["short-description"]}</h3>
+                            <p>{Groomsmen[0].type}</p>
                         </div>
-                        {groomsmen.map((data) => (
+                        {Groomsmen.map((data) => (
                             <p key={data.id} className="text-lg mt-[-7px]">
                                 {data.name}
                             </p>
                         ))}
 
                         <div className="wi-title-container-info mt-7">
-                            <h3>{bridesmaids[0]["short-description"]}</h3>
-                            <p>{bridesmaids[0].type}</p>
+                            <h3>{Bridesmaid[0]["short-description"]}</h3>
+                            <p>{Bridesmaid[0].type}</p>
                         </div>
-                        {bridesmaids.map((data) => (
+                        {Bridesmaid.map((data) => (
                             <p key={data.id} className="text-lg mt-[-7px]">
                                 {data.name}
                             </p>

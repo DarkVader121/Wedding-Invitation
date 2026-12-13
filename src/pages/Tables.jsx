@@ -49,7 +49,15 @@ const [searchName, setSearchName] = useState('');
                     {guests.length > 0 ? (
                         guests.map((guest) => (
                             <li key={guest.id} className="active-state">
-                                {guest.name} - {guest.type}
+                                <a
+                                    href="#"
+                                    onClick={(e) => {
+                                        e.preventDefault();
+                                        setSearchInput(guest.name);
+                                    }}
+                                >
+                                    {guest.name} - {guest.type}
+                                </a>
                             </li>
                         ))
                     ) : (

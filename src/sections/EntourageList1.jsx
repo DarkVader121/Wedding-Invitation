@@ -2,9 +2,9 @@ import { getGuestsByType } from "../services/guestService";
 
 
 const EntourageList1 = () => {
-    const ringBearerInfo = getGuestsByType("ring bearer");
+    const ringBearerInfo = getGuestsByType("Ring Bearer");
     // const arrhaeBearerInfo = getGuestsByType("arrhae bearer");
-    const bibleBearerInfo = getGuestsByType("bible bearer");
+    const bibleBearerInfo = getGuestsByType("Bible Bearer");
     return (
         <>
             <section>

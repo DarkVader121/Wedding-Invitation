@@ -5,22 +5,22 @@ const GroomBrideParents = () => {
     const bridesParents = getGuestsByType("Bride’s parents");
     const mainCelebrant = getGuestsByType("Main Celebrant");
     const coCelebrant = getGuestsByType("Co Celebrant");
-    const femalePrincipalInfo = getGuestsByType("Female Principal Sponsors");
-    const malePrincipalInfo = getGuestsByType("Male Principal Sponsors");
-    const femalePeerPrincipalInfo = getGuestsByType("Female Peer Principal Sponsors");
-    const malePeerPrincipalInfo = getGuestsByType("Male Peer Principal Sponsors");
+    const femalePrincipalInfo = getGuestsByType("Female Principal Sponsor");
+    const malePrincipalInfo = getGuestsByType("Male Principal Sponsor");
+    const femalePeerPrincipalInfo = getGuestsByType("Female Peer Sponsor");
+    const malePeerPrincipalInfo = getGuestsByType("Male Peer Sponsor");
     const bestmanInfo = getGuestsByType("Bestman");
-    const maidOfHonorInfo = getGuestsByType("maid of honor");
-    const veilInfo = getGuestsByType("veil");
-    const chordInfo = getGuestsByType("chord");
-    const candleInfo = getGuestsByType("candle");
-    const groomsmen = getGuestsByType("groomsmen");
-    const bridesmaids = getGuestsByType("bridesmaids");
-    const ringBearerInfo = getGuestsByType("ring bearer");
-    const coinBearerInfo = getGuestsByType("coin bearer");
-    const bibleBearerInfo = getGuestsByType("bible bearer");
-    const flowergirls = getGuestsByType("flower girls");
-    const heraldInfo = getGuestsByType("herald bearer");
+    const maidOfHonorInfo = getGuestsByType("Maid of Honor");
+    const veilInfo = getGuestsByType("Veil");
+    const chordInfo = getGuestsByType("Chord");
+    const candleInfo = getGuestsByType("Candle");
+    const Groomsmen = getGuestsByType("Groomsmen");
+    const Bridesmaid = getGuestsByType("Bridesmaid");
+    const ringBearerInfo = getGuestsByType("Ring Bearer");
+    const coinBearerInfo = getGuestsByType("Coin Bearer");
+    const bibleBearerInfo = getGuestsByType("Bible Bearer");
+    const flowergirls = getGuestsByType("Flower Girls");
+    const heraldInfo = getGuestsByType("Herald Bearer");
 
     const firstReading = getGuestsByType("First Reading");
     const secondReading = getGuestsByType("Second Reading");
@@ -219,14 +219,14 @@ const GroomBrideParents = () => {
                         ))}
                    
 
-                        {/* Groomsmen and Bridesmaids */}
+                        {/* Groomsmen and Bridesmaid */}
                         <div className="row w-full grid grid-cols-2 gap-3 mt-7">
                             <div className="text-right">
                                 {/* Groomsmen */}
                                 <div className="wi-title-container-info !items-end">
                                     <p>Groomsmen</p>
                                 </div>
-                                {groomsmen.map((parent, index) => (
+                                {Groomsmen.map((parent, index) => (
                                     <p className={`text-xs ${index === 0 ? '' : 'mt-3'}`} key={parent.id}>
                                         {parent.name}
                                     </p>
@@ -237,7 +237,7 @@ const GroomBrideParents = () => {
                                 <div className="wi-title-container-info">
                                     <p className="!ml-0">Bridesmaid</p>
                                 </div>
-                                {bridesmaids.map((data, index) => (
+                                {Bridesmaid.map((data, index) => (
                                     <p className={`text-xs ${index === 0 ? '' : 'mt-3'}`} key={data.id}>
                                         {data.name}
                                     </p>
