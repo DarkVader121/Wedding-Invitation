@@ -13,3 +13,7 @@ export const getGuestsByName = (name) => {
         )
         .slice(0, 5);
 };
+
+export const getTablematesByTable = (table) => {
+    return guests.filter(guest => guest.table === table);
+}
