@@ -10,7 +10,14 @@ section{
   background-size: cover;
 }
 
-p, a {
+ul {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  margin-top: .5rem;
+}
+
+p, a, li {
   font-family: var(--font-body);
   color: var(--color-primary);
   letter-spacing: -1px;
