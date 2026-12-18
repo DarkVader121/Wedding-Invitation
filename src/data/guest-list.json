@@ -52,15 +52,79 @@
         "id": 7,
         "name": "Rev. Fr. Jay C. Romualdo",
         "type": "Co Celebrant",
-        "short-description": "Loving"
+        "short-description": "Loving",
+        "table": "California",
+        "table-number": "VIP Table",
+        "chair": "17"
     },
-    { "id": 7, "name": "Mr. Gilbert C. Cagas", "type": "Male Principal Sponsor", "short-description": "Honored" },
-    { "id": 8, "name": "Hon. Sisinio C. Virtudazo", "type": "Male Principal Sponsor", "short-description": "Honored" },
-    { "id": 9, "name": "Hon. Derrick C. Virtudazo", "type": "Male Principal Sponsor", "short-description": "Honored" },
-    { "id": 10, "name": "Atty. Tammy I. Relampagos", "type": "Male Principal Sponsor", "short-description": "Honored" },
-    { "id": 11, "name": "Engr. Julius Jumang-it", "type": "Male Principal Sponsor", "short-description": "Honored" },
-    { "id": 12, "name": "Mr. Gil Cabalit", "type": "Male Principal Sponsor", "short-description": "Honored" },
-    { "id": 14, "name": "Mr. Jovenal Cagas", "type": "Male Principal Sponsor", "short-description": "Honored" },
+    {
+        "id": 7,
+        "name": "Mr. Gilbert C. Cagas",
+        "type": "Male Principal Sponsor",
+        "short-description": "Honored",
+        "table": "California",
+        "table-number": "VIP Table",
+        "chair": "1"
+    },    
+    {
+        "id": 8,
+        "name": "Hon. Sisinio C. Virtudazo",
+        "type": "Male Principal Sponsor",
+        "short-description": "Honored",
+        "table": "California",
+        "table-number": "VIP Table",
+        "chair": "3"
+    },
+    
+    {
+        "id": 9,
+        "name": "Hon. Derrick C. Virtudazo",
+        "type": "Male Principal Sponsor",
+        "short-description": "Honored",
+        "table": "California",
+        "table-number": "VIP Table",
+        "chair": "5"
+    },    
+
+    {
+        "id": 10,
+        "name": "Atty. Tammy I. Relampagos",
+        "type": "Male Principal Sponsor",
+        "short-description": "Honored",
+        "table": "California",
+        "table-number": "VIP Table",
+        "chair": "9"
+    },    
+
+    {
+        "id": 11,
+        "name": "Engr. Julius Jumang-it",
+        "type": "Male Principal Sponsor",
+        "short-description": "Honored",
+        "table": "California",
+        "table-number": "VIP Table",
+        "chair": "11"
+    },
+
+    {
+        "id": 12,
+        "name": "Mr. Gil Cabalit",
+        "type": "Male Principal Sponsor",
+        "short-description": "Honored",
+        "table": "California",
+        "table-number": "VIP Table",
+        "chair": "7"
+    },  
+
+    {
+        "id": 14,
+        "name": "Mr. Jovenal Cagas",
+        "type": "Male Principal Sponsor",
+        "short-description": "Honored",
+        "table": "California",
+        "table-number": "VIP Table",
+        "chair": "13"
+    },
     {
         "id": 14.1,
         "name": "Mr. Silverio B. Caga-anan",
@@ -138,9 +202,16 @@
         "table": "Texas",
         "table-number": "VIP Table",
         "chair": "3"
-    },     
-    { "id": 26, "table": "Canada", "table-number": "Table 2", "chair": "1", "name": "Mr. Ramon Araneta", "type": "Male Principal Sponsor", "short-description": "Honored" },
-    
+    }, 
+    {
+        "id": 26,
+        "table": "California",
+        "table-number": "VIP Table",
+        "chair": "15",
+        "name": "Mr. Ramon Araneta",
+        "type": "Male Principal Sponsor",
+        "short-description": "Honored"
+    },      
     {
         "id": 26,
         "name": "Mr. Emmanuel T. Tagud",
@@ -151,13 +222,75 @@
         "chair": "17"
     },
 
-    { "id": 26, "name": "Mrs. Marilou P. Cagas", "type": "Female Principal Sponsor", "short-description": "Honored" },
-    { "id": 27, "name": "Mrs. Alice R. Virtudazo", "type": "Female Principal Sponsor", "short-description": "Honored" },
-    { "id": 28, "name": "Atty. Luz Z. Virtudazo", "type": "Female Principal Sponsor", "short-description": "Honored" },
-    { "id": 29, "name": "Mrs. Nisa P. Relampagos", "type": "Female Principal Sponsor", "short-description": "Honored" },
-    { "id": 30, "name": "Mrs. Hannah M. Jumang-it", "type": "Female Principal Sponsor", "short-description": "Honored" },
-    { "id": 31, "name": "Mrs. Patricia C. Cabalit", "type": "Female Principal Sponsor", "short-description": "Honored" },
-    { "id": 33, "name": "Mrs. Visitacion Cagas", "type": "Female Principal Sponsor", "short-description": "Honored" },
+    {
+        "id": 26,
+        "name": "Mrs. Marilou P. Cagas",
+        "type": "Female Principal Sponsor",
+        "short-description": "Honored",
+        "table": "California",
+        "table-number": "VIP Table",
+        "chair": "2"
+    },    
+    {
+        "id": 27,
+        "name": "Mrs. Alice R. Virtudazo",
+        "type": "Female Principal Sponsor",
+        "short-description": "Honored",
+        "table": "California",
+        "table-number": "VIP Table",
+        "chair": "4"
+    },    
+    
+    {
+        "id": 28,
+        "name": "Atty. Luz Z. Virtudazo",
+        "type": "Female Principal Sponsor",
+        "short-description": "Honored",
+        "table": "California",
+        "table-number": "VIP Table",
+        "chair": "6"
+    },    
+
+    {
+        "id": 29,
+        "name": "Mrs. Nisa P. Relampagos",
+        "type": "Female Principal Sponsor",
+        "short-description": "Honored",
+        "table": "California",
+        "table-number": "VIP Table",
+        "chair": "10"
+    },    
+
+    {
+        "id": 30,
+        "name": "Mrs. Hannah M. Jumang-it",
+        "type": "Female Principal Sponsor",
+        "short-description": "Honored",
+        "table": "California",
+        "table-number": "VIP Table",
+        "chair": "12"
+    },
+
+    {
+        "id": 31,
+        "name": "Mrs. Patricia C. Cabalit",
+        "type": "Female Principal Sponsor",
+        "short-description": "Honored",
+        "table": "California",
+        "table-number": "VIP Table",
+        "chair": "8"
+    },    
+
+    {
+        "id": 33,
+        "name": "Mrs. Visitacion Cagas",
+        "type": "Female Principal Sponsor",
+        "short-description": "Honored",
+        "table": "California",
+        "table-number": "VIP Table",
+        "chair": "14"
+    },
+
     {
         "id": 33.1,
         "name": "Mrs. Rosa Caga-anan",
@@ -236,8 +369,15 @@
         "table-number": "VIP Table",
         "chair": "4"
     },
-    { "id": 39.2,  "table": "Canada", "table-number": "Table 2", "chair": "2", "name": "Mrs. Ma. Josefina Araneta", "type": "Female Principal Sponsor", "short-description": "Honored" },
-    
+    {
+        "id": 39.2,
+        "name": "Mrs. Ma. Josefina Araneta",
+        "type": "Female Principal Sponsor",
+        "short-description": "Honored",
+        "table": "California",
+        "table-number": "VIP Table",
+        "chair": "16"
+    },
     {
         "id": 39.3,
         "name": "Mrs. Rosalyn B. Tagud",
