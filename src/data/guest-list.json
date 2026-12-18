@@ -762,7 +762,10 @@
         "id": 102,
         "name": "Mr. Francis Niño R. Opog",
         "type": "Second Reading",
-        "short-description": "Gentle"
+        "short-description": "Gentle",
+        "table": "Vatican City",
+        "table-number": "Table 11",
+        "chair": "1"
     },
     {
         "id": 103,
@@ -831,22 +834,31 @@
         "chair": "9"
     },
     {
-        "id": 110,
-        "name": "Mr. Andre Paul C. Visarra",
-        "type": "Offertory Fruits",
-        "short-description": "Gentle"
+    "id": 110,
+    "name": "Mr. Andre Paul C. Visarra",
+    "type": "Offertory Fruits",
+    "short-description": "Gentle",
+    "table": "Vatican City",
+    "table-number": "Table 11",
+    "chair": "3"
     },
     {
-        "id": 111,
-        "name": "Mr. Harley Jamil Tiananga",
-        "type": "Offertory Fruits",
-        "short-description": "Gentle"
+    "id": 111,
+    "name": "Mr. Harley Jamil Tiananga",
+    "type": "Offertory Fruits",
+    "short-description": "Gentle",
+    "table": "Vatican City",
+    "table-number": "Table 11",
+    "chair": "4"
     },
     {
         "id": 112,
         "name": "Mr. Dan John Cholo A. Alido",
         "type": "Host & Wine",
-        "short-description": "Gentle"
+        "short-description": "Gentle",
+        "table": "Vatican City",
+        "table-number": "Table 11",
+        "chair": "2"
     },
     {
         "id": 113,
@@ -1544,6 +1556,42 @@
         "table": "Italy",
         "table-number": "Table 10",
         "chair": "9"
+    },
+    {
+        "id": 197,
+        "name": "Mr. Arvin Paul T. Aliñab",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Vatican City",
+        "table-number": "Table 11",
+        "chair": "5"
+    },
+    {
+        "id": 198,
+        "name": "Mr. Ardel John D. Estillore",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Vatican City",
+        "table-number": "Table 11",
+        "chair": "6"
+    },
+    {
+        "id": 199,
+        "name": "Mr. Roy Jay Y. Bibat",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Vatican City",
+        "table-number": "Table 11",
+        "chair": "7"
+    },
+    {
+        "id": 200,
+        "name": "Mr. Zeph Rey Resabal",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Vatican City",
+        "table-number": "Table 11",
+        "chair": "8"
     }
 
 
