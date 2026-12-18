@@ -796,12 +796,12 @@
     },
     {
         "id": 106,
-        "name": "Mr. Paul Garret C. Lacsi",
+        "name": "Mr. Paul Garet C. Lacsi",
         "type": "Offertory Candle",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 4",
-        "chair": "6"
+        "table-number": "Table 5",
+        "chair": "5"
     },
     {
         "id": 107,
@@ -809,7 +809,7 @@
         "type": "Offertory Candle",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 4",
+        "table-number": "Table 5",
         "chair": "6"
     },
     {
@@ -818,7 +818,7 @@
         "type": "Offertory Flowers",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 4",
+        "table-number": "Table 5",
         "chair": "10"
     },
     {
@@ -1047,7 +1047,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 4",
+        "table-number": "Table 5",
         "chair": "1"
     },
     {
@@ -1056,7 +1056,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 4",
+        "table-number": "Table 5",
         "chair": "2"
     },
     {
@@ -1065,7 +1065,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 4",
+        "table-number": "Table 5",
         "chair": "3"
     },
     {
@@ -1074,7 +1074,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 4",
+        "table-number": "Table 5",
         "chair": "4"
     },
     {
@@ -1083,7 +1083,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 4",
+        "table-number": "Table 5",
         "chair": "7"
     },
     {
@@ -1092,7 +1092,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 4",
+        "table-number": "Table 5",
         "chair": "8"
     }
 ]
