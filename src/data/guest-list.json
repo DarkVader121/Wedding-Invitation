@@ -1699,15 +1699,6 @@
         "chair": "2"
     },
     {
-        "id": 208,
-        "name": "Mrs. Daisy Ann M. Arzaga",
-        "type": "Guest",
-        "short-description": "Gentle",
-        "table": "Spain",
-        "table-number": "Table 13",
-        "chair": "3"
-    },
-    {
         "id": 209,
         "name": "Mr. Charlie Arzaga",
         "type": "Guest",
