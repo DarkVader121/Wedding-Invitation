@@ -798,25 +798,37 @@
         "id": 106,
         "name": "Mr. Paul Garret C. Lacsi",
         "type": "Offertory Candle",
-        "short-description": "Gentle"
+        "short-description": "Gentle",
+        "table": "Australia",
+        "table-number": "Table 4",
+        "chair": "6"
     },
     {
         "id": 107,
         "name": "Ms. Christine Iffy C. Lacsi",
         "type": "Offertory Candle",
-        "short-description": "Gentle"
+        "short-description": "Gentle",
+        "table": "Australia",
+        "table-number": "Table 4",
+        "chair": "6"
     },
     {
         "id": 108,
         "name": "Mr. Erwin Ted Nuez",
         "type": "Offertory Flowers",
-        "short-description": "Gentle"
+        "short-description": "Gentle",
+        "table": "Australia",
+        "table-number": "Table 4",
+        "chair": "10"
     },
     {
         "id": 109,
         "name": "Mrs. Flordelyn C. Nuez",
         "type": "Offertory Flowers",
-        "short-description": "Gentle"
+        "short-description": "Gentle",
+        "table": "Australia",
+        "table-number": "Table 4",
+        "chair": "9"
     },
     {
         "id": 110,
@@ -1028,5 +1040,59 @@
         "table": "Hongkong",
         "table-number": "Table 4",
         "chair": "10"
+    },
+    {
+        "id": 141,
+        "name": "Mrs. Marilou C. Dagcuta",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Australia",
+        "table-number": "Table 4",
+        "chair": "1"
+    },
+    {
+        "id": 142,
+        "name": "Mr. Albert Dagcuta",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Australia",
+        "table-number": "Table 4",
+        "chair": "2"
+    },
+    {
+        "id": 143,
+        "name": "Mrs. Tita Lacsi",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Australia",
+        "table-number": "Table 4",
+        "chair": "3"
+    },
+    {
+        "id": 144,
+        "name": "Mr. Raul Lacsi",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Australia",
+        "table-number": "Table 4",
+        "chair": "4"
+    },
+    {
+        "id": 147,
+        "name": "Mrs. Avelina C. Cagas",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Australia",
+        "table-number": "Table 4",
+        "chair": "7"
+    },
+    {
+        "id": 148,
+        "name": "Mrs. Dandie C. Virtudazo",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Australia",
+        "table-number": "Table 4",
+        "chair": "8"
     }
 ]
