@@ -70,7 +70,7 @@
     },    
     {
         "id": 8,
-        "name": "VM Engr.  Sisinio C. Virtudazo",
+        "name": "Judge Sisinio C. Virtudazo",
         "type": "Male Principal Sponsor",
         "short-description": "Honored",
         "table": "California",
@@ -80,7 +80,7 @@
     
     {
         "id": 9,
-        "name": "Hon. Derrick C. Virtudazo",
+        "name": "VM Engr. Derrick C. Virtudazo",
         "type": "Male Principal Sponsor",
         "short-description": "Honored",
         "table": "California",
@@ -572,8 +572,11 @@
         "id": 79,
         "name": "Mr. Troy R. Besinga",
         "type": "Bestman",
-        "short-description": "Genuine"
-    },
+        "short-description": "Genuine",
+        "table": "France",
+        "table-number": "Table 14",
+        "chair": "1"
+    },  
     {
         "id": 80,
         "name": "Ms. Dreams Jesther L. Cagas",
@@ -638,11 +641,56 @@
         "table-number": "Table 2",
         "chair": "3"
     },
-    {"id":83,"name":"Mr. Andy B. Lapac","type":"Groomsmen","short-description":"Loyal"},
-    {"id":84,"name":"Mr. Fergus Harry Lubay","type":"Groomsmen","short-description":"Loyal"},
-    {"id":85,"name":"Mr. Jeavon Anthony B. Rosco","type":"Groomsmen","short-description":"Loyal"},
-    {"id":86,"name":"Mr. Jesfrancis L. Acedillo","type":"Groomsmen","short-description":"Loyal"},
-    {"id":87,"name":"Mr. Marek Andre P. Efondol","type":"Groomsmen","short-description":"Loyal"},
+    
+    {
+        "id": 83,
+        "name": "Mr. Andy B. Lapac",
+        "type": "Groomsmen",
+        "short-description": "Loyal",
+        "table": "France",
+        "table-number": "Table 14",
+        "chair": "2"
+    },    
+
+    {
+        "id": 84,
+        "name": "Mr. Fergus Harry Lubay",
+        "type": "Groomsmen",
+        "short-description": "Loyal",
+        "table": "France",
+        "table-number": "Table 14",
+        "chair": "6"
+    },    
+
+    {
+        "id": 85,
+        "name": "Mr. Jeavon Anthony B. Rosco",
+        "type": "Groomsmen",
+        "short-description": "Loyal",
+        "table": "France",
+        "table-number": "Table 14",
+        "chair": "3"
+    },    
+
+    {
+        "id": 86,
+        "name": "Mr. Jesfrancis L. Acedillo",
+        "type": "Groomsmen",
+        "short-description": "Loyal",
+        "table": "France",
+        "table-number": "Table 14",
+        "chair": "5"
+    },    
+
+    {
+        "id": 87,
+        "name": "Mr. Marek Andre P. Efondol",
+        "type": "Groomsmen",
+        "short-description": "Loyal",
+        "table": "France",
+        "table-number": "Table 14",
+        "chair": "4"
+    },
 
     {"id":88,"name":"Dr. Dixie Joice L. Amatong","type":"Bridesmaid","short-description":"Loyal"},
     {"id":89,"name":"Ms. Bea Riza L. Amores","type":"Bridesmaid","short-description":"Loyal"},
@@ -841,7 +889,7 @@
     },
     {
         "id": 126,
-        "name": "Primitivo Palma Jr.",
+        "name": "Mr. Primitivo Palma Jr.",
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Canada",
@@ -855,6 +903,42 @@
         "short-description": "Gentle",
         "table": "Germany",
         "table-number": "Table 1",
+        "chair": "10"
+    }, 
+    {
+        "id": 128,
+        "name": "Mitzi E. Castulo",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "France",
+        "table-number": "Table 14",
+        "chair": "7"
+    },
+    {
+        "id": 129,
+        "name": "Angel Rose Tagud",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "France",
+        "table-number": "Table 14",
+        "chair": "8"
+    },
+    {
+        "id": 130,
+        "name": "Mrs. Sean Jacob Aclo",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "France",
+        "table-number": "Table 14",
+        "chair": "9"
+    },
+    {
+        "id": 131,
+        "name": "Ms. Mary Claire Guillena",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "France",
+        "table-number": "Table 14",
         "chair": "10"
     }
 ]
