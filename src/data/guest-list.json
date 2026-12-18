@@ -701,12 +701,24 @@
         "table-number": "Table 12",
         "chair": "1"
     },    
-    
-    
-    {"id":89,"name":"Ms. Bea Riza L. Amores","type":"Bridesmaid","short-description":"Loyal"},
-    
-    {"id":90,"name":"Mrs. Daisy Ann M. Arzaga","type":"Bridesmaid","short-description":"Loyal"},
-    
+    {
+        "id": 89,
+        "name": "Ms. Bea Riza L. Amores",
+        "type": "Bridesmaid",
+        "short-description": "Gentle",
+        "table": "Spain",
+        "table-number": "Table 13",
+        "chair": "7"
+    },
+    {
+        "id": 90,
+        "name": "Mrs. Daisy Ann M. Arzaga",
+        "type": "Bridesmaid",
+        "short-description": "Gentle",
+        "table": "Spain",
+        "table-number": "Table 13",
+        "chair": "3"
+    },
     {
         "id": 91,
         "name": "Ms. Marianette B. Barimbao",
@@ -1629,7 +1641,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Singapore",
-        "table-number": "Table 11",
+        "table-number": "Table 12",
         "chair": "2"
     },
     {
@@ -1659,13 +1671,76 @@
         "table-number": "Table 12",
         "chair": "5"
     }, 
-        {
+    {
         "id": 205,
         "name": "Ms. Crystal Jane Merencillo",
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Singapore",
         "table-number": "Table 12",
+        "chair": "7"
+    },
+    {
+        "id": 206,
+        "name": "Mr. Azriel G. Cericos",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Spain",
+        "table-number": "Table 13",
+        "chair": "1"
+    },
+    {
+        "id": 207,
+        "name": "Mr. Matthew A. Pamaong",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Spain",
+        "table-number": "Table 13",
+        "chair": "2"
+    },
+    {
+        "id": 208,
+        "name": "Mrs. Daisy Ann M. Arzaga",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Spain",
+        "table-number": "Table 13",
+        "chair": "3"
+    },
+    {
+        "id": 209,
+        "name": "Mr. Charlie Arzaga",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Spain",
+        "table-number": "Table 13",
+        "chair": "4"
+    },
+    {
+        "id": 210,
+        "name": "Mrs. Rapunzel D. Chan",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Spain",
+        "table-number": "Table 13",
+        "chair": "5"
+    },
+    {
+        "id": 211,
+        "name": "Mr. Prince Quienn Chan",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Spain",
+        "table-number": "Table 13",
+        "chair": "6"
+    },
+    {
+        "id": 212,
+        "name": "Ms. Bea Riza L. Amores",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Spain",
+        "table-number": "Table 13",
         "chair": "7"
     }
 ]
