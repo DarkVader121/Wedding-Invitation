@@ -113,12 +113,18 @@ useEffect(() => {
 
                             <ul>
                                 {tablemates.map((guest) => (
-                                    <li
+                                    <a
+                                        href="#"
+                                        onClick={(e) => {
+                                            e.preventDefault();
+                                            setSearchInput(guest.name);
+                                            setSelectedGuest(guest);
+                                        }}
                                         key={guest.id}
                                         className="active-state text-center"
                                     >
                                         {guest.name}
-                                    </li>
+                                    </a>
                                 ))}
                             </ul>
 
