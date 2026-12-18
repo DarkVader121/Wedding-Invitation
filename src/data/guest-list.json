@@ -696,8 +696,15 @@
     {"id":89,"name":"Ms. Bea Riza L. Amores","type":"Bridesmaid","short-description":"Loyal"},
     {"id":90,"name":"Mrs. Daisy Ann M. Arzaga","type":"Bridesmaid","short-description":"Loyal"},
     {"id":91,"name":"Ms. Marianette B. Barimbao","type":"Bridesmaid","short-description":"Loyal"},
-    {"id":92,"name":"Mrs. Abigail M. Pamaong","type":"Bridesmaid","short-description":"Loyal"},
-    
+    {
+        "id": 92,
+        "name": "Mrs. Abigail M. Pamaong",
+        "type": "Bridesmaid",
+        "short-description": "Loyal",
+        "table": "Hongkong",
+        "table-number": "Table 4",
+        "chair": "1"
+    },    
     {
         "id": 97,
         "name": "Christof Jeshua P. Cagas",
@@ -939,6 +946,87 @@
         "short-description": "Gentle",
         "table": "France",
         "table-number": "Table 14",
+        "chair": "10"
+    },
+    {
+        "id": 132,
+        "name": "Mr. Wilt Pamaong",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Hongkong",
+        "table-number": "Table 4",
+        "chair": "2"
+    },
+    {
+        "id": 133,
+        "name": "Mr. James Mataflorida",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Hongkong",
+        "table-number": "Table 4",
+        "chair": "3"
+    },
+     {
+        "id": 134,
+        "name": "Mrs. Alma R. Lingo",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Hongkong",
+        "table-number": "Table 4",
+        "chair": "4"
+    },
+    {
+        "id": 135,
+        "name": "Ms. Gabrielle Cabalit",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Hongkong",
+        "table-number": "Table 4",
+        "chair": "5"
+    },
+    {
+        "id": 136,
+        "name": "Ms. Desiree Faith R. Lingo",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Hongkong",
+        "table-number": "Table 4",
+        "chair": "6"
+    },
+    {
+        "id": 137,
+        "name": "Mr. Dio Gadriel Lingo",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Hongkong",
+        "table-number": "Table 4",
+        "chair": "7"
+    },
+    {
+        "id": 138,
+        "name": "Mr. Koa Antonio De Leon",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Hongkong",
+        "table-number": "Table 4",
+        "chair": "8"
+    },
+    {
+        "id": 139,
+        "name": "Mrs. Narcy B. Magallanes",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Hongkong",
+        "table-number": "Table 4",
+        "chair": "9"
+    },
+    {
+        "id": 140,
+        "name": "Mr. Alfonsitos Magallanes",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Hongkong",
+        "table-number": "Table 4",
         "chair": "10"
     }
 ]
