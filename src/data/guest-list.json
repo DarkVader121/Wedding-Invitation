@@ -40,7 +40,9 @@
         "name": "Mrs. Esther L. Cagas",
         "type": "Bride’s parents",
         "short-description": "Loving",
-        "table": "Table 1 Germany"
+        "table": "Germany",
+        "table-number": "Table 1",
+        "chair": "1"
     },
     {
         "id": 6,
@@ -68,7 +70,7 @@
     },    
     {
         "id": 8,
-        "name": "Hon. Sisinio C. Virtudazo",
+        "name": "VM Engr.  Sisinio C. Virtudazo",
         "type": "Male Principal Sponsor",
         "short-description": "Honored",
         "table": "California",
@@ -576,20 +578,29 @@
         "id": 80,
         "name": "Ms. Dreams Jesther L. Cagas",
         "type": "Maid of Honor",
-        "short-description": "Precious"
+        "short-description": "Precious",
+        "table": "Germany",
+        "table-number": "Table 1",
+        "chair": "8"
     },
    
     {
         "id": 82,
         "name": "Engr. Alistair Jesse L. Cagas",
         "type": "Veil",
-        "short-description": "Chosen"
+        "short-description": "Chosen",
+        "table": "Germany",
+        "table-number": "Table 1",
+        "chair": "6"
     },
     {
         "id": 81,
         "name": "Ms. Marianee Farah Lubay",
         "type": "Veil",
-        "short-description": "Chosen"
+        "short-description": "Chosen",
+        "table": "Germany",
+        "table-number": "Table 1",
+        "chair": "7"
     },
     {
         "id": 83,
@@ -613,7 +624,10 @@
         "id": 85,
         "name": "Engr. Jose Jassim L. Cagas",
         "type": "Candle",
-        "short-description": "Wholehearted"
+        "short-description": "Wholehearted",
+        "table": "Germany",
+        "table-number": "Table 1",
+        "chair": "8"
     },
     {
         "id": 86,
@@ -778,29 +792,37 @@
         "name": "Mr. Nathaniel John L. Cagas",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Table 1 Germany"
-    }, 
+        "table": "Germany",
+        "table-number": "Table 1",
+        "chair": "2"
+    },
     {
         "id": 115,
         "name": "Mrs. Eleanor D. Cagas",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Table 1 Germany"
-    }, 
+        "table": "Germany",
+        "table-number": "Table 1",
+        "chair": "3"
+    },
     {
         "id": 116,
         "name": "Mrs. Elizabeth Joan Cagas",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Table 1 Germany"
+        "table": "Germany",
+        "table-number": "Table 1",
+        "chair": "4"
     },
     {
         "id": 117,
         "name": "Luke Ethan Cagas",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Table 1 Germany"
-    },
+        "table": "Germany",
+        "table-number": "Table 1",
+        "chair": "5"
+    },     
     {
         "id": 124,
         "name": "Mama te yanee",
@@ -824,6 +846,15 @@
         "short-description": "Gentle",
         "table": "Canada",
         "table-number": "Table 2",
+        "chair": "10"
+    }, 
+    {
+        "id": 127,
+        "name": "Archerry de Vera",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Germany",
+        "table-number": "Table 1",
         "chair": "10"
     }
 ]
