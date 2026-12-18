@@ -1733,14 +1733,5 @@
         "table": "Spain",
         "table-number": "Table 13",
         "chair": "6"
-    },
-    {
-        "id": 212,
-        "name": "Ms. Bea Riza L. Amores",
-        "type": "Guest",
-        "short-description": "Gentle",
-        "table": "Spain",
-        "table-number": "Table 13",
-        "chair": "7"
     }
 ]
