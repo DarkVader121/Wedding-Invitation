@@ -156,17 +156,6 @@
         "table-number": "VIP Table",
         "chair": "7"
     },
-
-    {
-        "id": 17,
-        "name": "Mr. Samuel Pagud",
-        "type": "Male Principal Sponsor",
-        "short-description": "Honored",
-        "table": "Texas",
-        "table-number": "VIP Table",
-        "chair": "9"
-    },
-
     {
         "id": 18,
         "name": "Mr. Gerry Arot",
@@ -321,18 +310,7 @@
         "table": "Texas",
         "table-number": "VIP Table",
         "chair": "8"
-    },  
-
-    {
-        "id": 36,
-        "name": "Mrs. Milagros Pagud",
-        "type": "Female Principal Sponsor",
-        "short-description": "Honored",
-        "table": "Texas",
-        "table-number": "VIP Table",
-        "chair": "10"
     },    
-
     {
         "id": 37,
         "name": "Mrs. Mercy Arot",
@@ -473,9 +451,9 @@
         "name": "Engr. Ma. Janadel L. Cagas",
         "type": "Male Peer Sponsor",
         "short-description": "",
-        "table": "Nevada",
-        "table-number": "VIP Table",
-        "chair": "17"
+        "table": "Germany",
+        "table-number": "Table 1",
+        "chair": "6"
     },
     {
         "id": 61,
@@ -563,10 +541,10 @@
         "name": "Mrs. Marian G. Langitan",
         "type": "Female Peer Sponsor",
         "short-description": "",
-        "table": "Nevada",
-        "table-number": "VIP Table",
-        "chair": "18"
-    },    
+        "table": "Germany",
+        "table-number": "Table 1",
+        "chair": "7"
+    },
 
     {
         "id": 79,
@@ -584,9 +562,8 @@
         "short-description": "Precious",
         "table": "Germany",
         "table-number": "Table 1",
-        "chair": "8"
+        "chair": "10"
     },
-   
     {
         "id": 82,
         "name": "Engr. Alistair Jesse L. Cagas",
@@ -594,7 +571,7 @@
         "short-description": "Chosen",
         "table": "Germany",
         "table-number": "Table 1",
-        "chair": "6"
+        "chair": "8"
     },
     {
         "id": 81,
@@ -603,7 +580,7 @@
         "short-description": "Chosen",
         "table": "Germany",
         "table-number": "Table 1",
-        "chair": "7"
+        "chair": "9"
     },
     {
         "id": 83,
@@ -630,7 +607,7 @@
         "short-description": "Wholehearted",
         "table": "Germany",
         "table-number": "Table 1",
-        "chair": "8"
+        "chair": "4"
     },
     {
         "id": 86,
@@ -867,22 +844,22 @@
         "chair": "9"
     },
     {
-    "id": 110,
-    "name": "Mr. Andre Paul C. Visarra",
-    "type": "Offertory Fruits",
-    "short-description": "Gentle",
-    "table": "Vatican City",
-    "table-number": "Table 11",
-    "chair": "3"
+        "id": 110,
+        "name": "Mr. Andre Paul C. Visarra",
+        "type": "Offertory Fruits",
+        "short-description": "Gentle",
+        "table": "Vatican City",
+        "table-number": "Table 11",
+        "chair": "3"
     },
     {
-    "id": 111,
-    "name": "Mr. Harley Jamil Tiananga",
-    "type": "Offertory Fruits",
-    "short-description": "Gentle",
-    "table": "Vatican City",
-    "table-number": "Table 11",
-    "chair": "4"
+        "id": 111,
+        "name": "Mr. Harley Jamil Tiananga",
+        "type": "Offertory Fruits",
+        "short-description": "Gentle",
+        "table": "Vatican City",
+        "table-number": "Table 11",
+        "chair": "4"
     },
     {
         "id": 112,
@@ -924,19 +901,13 @@
         "id": 116,
         "name": "Ms. Elizabeth Joan Cagas",
         "type": "Guest",
-        "short-description": "Gentle",
-        "table": "Germany",
-        "table-number": "Table 1",
-        "chair": "4"
+        "short-description": "Gentle"
     },
     {
         "id": 117,
         "name": "Mr. Luke Ethan Cagas",
         "type": "Guest",
-        "short-description": "Gentle",
-        "table": "Germany",
-        "table-number": "Table 1",
-        "chair": "5"
+        "short-description": "Gentle"
     },     
     {
         "id": 124,
@@ -970,7 +941,7 @@
         "short-description": "Gentle",
         "table": "Germany",
         "table-number": "Table 1",
-        "chair": "10"
+        "chair": "5"
     }, 
     {
         "id": 128,
