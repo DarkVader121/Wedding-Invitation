@@ -371,39 +371,29 @@
         "id": 50,
         "name": "Mr. Gabriel Petersen",
         "type": "Male Peer Sponsor",
-        "short-description": "",
-        "table": "Nevada",
-        "table-number": "VIP Table",
-        "chair": "1"
+        "short-description": ""
     },
 
     {
         "id": 53,
         "name": "Mr. Prince Leo B. Hampac",
         "type": "Male Peer Sponsor",
-        "short-description": "",
-        "table": "Nevada",
-        "table-number": "VIP Table",
-        "chair": "3"
+        "short-description": ""
     },    
-
     {
         "id": 54,
         "name": "Mr. Frian Paul A. Ayop",
         "type": "Male Peer Sponsor",
-        "short-description": "",
-        "table": "Nevada",
-        "table-number": "VIP Table",
-        "chair": "10"
+        "short-description": ""
     },    
     {
         "id": 51,
-        "name": "Mr. Jade Liray",
+        "name": "Mr. Jade Lagria",
         "type": "Male Peer Sponsor",
         "short-description": "",
         "table": "Nevada",
-        "table-number": "VIP Table",
-        "chair": "8"
+        "table-number": "Table 4",
+        "chair": "4"
     },    
     {
         "id": 52,
@@ -411,28 +401,22 @@
         "type": "Male Peer Sponsor",
         "short-description": "",
         "table": "Nevada",
-        "table-number": "VIP Table",
-        "chair": "5"
+        "table-number": "Table 4",
+        "chair": "1"
     },
 
     {
         "id": 55,
         "name": "Mr. Manuel Viktor F. Salaum",
         "type": "Male Peer Sponsor",
-        "short-description": "",
-        "table": "Nevada",
-        "table-number": "VIP Table",
-        "chair": "11"
+        "short-description": ""
     },    
 
     {
         "id": 55,
         "name": "Mr. George Paul Cabalit",
         "type": "Male Peer Sponsor",
-        "short-description": "",
-        "table": "Nevada",
-        "table-number": "VIP Table",
-        "chair": "13"
+        "short-description": ""
     },
         
     {
@@ -460,29 +444,24 @@
         "name": "Ms. Dianna Marie C. Padenal",
         "type": "Female Peer Sponsor",
         "short-description": "",
-        "table": "Nevada",
-        "table-number": "VIP Table",
-        "chair": "2"
+        "table": "",
+        "table-number": "",
+        "chair": ""
     },      
 
     {
         "id": 64,
         "name": "Mrs. Angelica L. Hampac",
         "type": "Female Peer Sponsor",
-        "short-description": "",
-        "table": "Nevada",
-        "table-number": "VIP Table",
-        "chair": "4"
+        "short-description": ""
+
     },    
 
     {
         "id": 65,
         "name": "Mrs. Alyssa Fe H. Ayop",
         "type": "Female Peer Sponsor",
-        "short-description": "",
-        "table": "Nevada",
-        "table-number": "VIP Table",
-        "chair": "9"
+        "short-description": ""
     },
     {
         "id": 65,
@@ -490,8 +469,8 @@
         "type": "Female Peer Sponsor",
         "short-description": "",
         "table": "Nevada",
-        "table-number": "VIP Table",
-        "chair": "7"
+        "table-number": "Table 4",
+        "chair": "3"
     },
         
     {
@@ -500,18 +479,15 @@
         "type": "Female Peer Sponsor",
         "short-description": "",
         "table": "Nevada",
-        "table-number": "VIP Table",
-        "chair": "6"
+        "table-number": "Table 4",
+        "chair": "2"
     },
 
     {
         "id": 66.1,
         "name": "Mrs. Aimee Joy R. Salaum",
         "type": "Female Peer Sponsor",
-        "short-description": "",
-        "table": "Nevada",
-        "table-number": "VIP Table",
-        "chair": "12"
+        "short-description": ""
     },    
 
     {
@@ -948,7 +924,10 @@
         "id": 126,
         "name": "Mr. Primitivo Palma Jr.",
         "type": "Guest",
-        "short-description": "Gentle"
+        "short-description": "Gentle",
+        "table": "Nevada",
+        "table-number": "Table 4",
+        "chair": "5"
     }, 
     {
         "id": 127,
@@ -1279,36 +1258,36 @@
         "name": "Mr. Krisjanson P. Cagas",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Switzerland",
-        "table-number": "Table 7",
-        "chair": "7"
+        "table": "Nevada",
+        "table-number": "Table 4",
+        "chair": "6"
     },
     {
         "id": 165,
         "name": "Ms. Kassandra Abigail P. Cagas",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Switzerland",
-        "table-number": "Table 7",
-        "chair": "8"
+        "table": "Nevada",
+        "table-number": "Table 4",
+        "chair": "7"
     },
     {
         "id": 166,
         "name": "Ms. Cinzy C. Nuez",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Switzerland",
-        "table-number": "Table 7",
-        "chair": "9"
+        "table": "Nevada",
+        "table-number": "Table 4",
+        "chair": "8"
     },
     {
         "id": 167,
         "name": "Mr. Shad C. Nuez",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Switzerland",
-        "table-number": "Table 7",
-        "chair": "10"
+        "table": "Nevada",
+        "table-number": "Table 4",
+        "chair": "9"
     },
     {
         "id": 168,
@@ -1731,6 +1710,15 @@
         "short-description": "",
         "table": "Philippines",
         "table-number": "Table 3",
+        "chair": "10"
+    },
+    {
+        "id": 226,
+        "name": "Ms. Phoebe Luisa C. Dagcuta",
+        "type": "Guest",
+        "short-description": "",
+        "table": "Nevada",
+        "table-number": "Table 4",
         "chair": "10"
     }
 ]
