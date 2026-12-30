@@ -55,9 +55,9 @@
         "name": "Rev. Fr. Jay C. Romualdo",
         "type": "Co Celebrant",
         "short-description": "Loving",
-        "table": "California",
-        "table-number": "VIP Table",
-        "chair": "17"
+        "table": "Canada",
+        "table-number": "Table 2",
+        "chair": "10"
     },
     {
         "id": 7,
@@ -929,10 +929,7 @@
         "id": 126,
         "name": "Mr. Primitivo Palma Jr.",
         "type": "Guest",
-        "short-description": "Gentle",
-        "table": "Canada",
-        "table-number": "Table 2",
-        "chair": "10"
+        "short-description": "Gentle"
     }, 
     {
         "id": 127,
