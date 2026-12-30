@@ -87,7 +87,7 @@ useEffect(() => {
                             
 
                             <div className="flex flex-col justify-center items-center">
-                                <h2 className="text-7xl text-center font-subtitle !font-bold">
+                                <h2 className="text-6xl text-center font-subtitle !font-bold">
                                     {selectedGuest.table}
                                 </h2>
                                 <p className="text-lg mt-3">
@@ -99,7 +99,7 @@ useEffect(() => {
                             <br />
 
                             <div className="flex flex-col justify-center items-center">
-                                <h2 className="text-7xl text-center font-subtitle !font-bold">
+                                <h2 className="text-6xl text-center font-subtitle !font-bold">
                                     {selectedGuest.chair}
                                 </h2>
                                 <p className="text-lg mt-3">Chair</p>
@@ -123,7 +123,10 @@ useEffect(() => {
                                         key={guest.id}
                                         className="active-state text-center"
                                     >
-                                        {guest.name}
+                                        {guest.name}  
+                                        {guest.child && (
+                                            <span> with {guest.child}</span>
+                                        )}
                                     </a>
                                 ))}
                             </ul>

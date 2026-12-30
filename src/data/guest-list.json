@@ -440,9 +440,9 @@
         "name": "Mr. Angel Joshua L. Cagas",
         "type": "Male Peer Sponsor",
         "short-description": "",
-        "table": "Nevada",
-        "table-number": "VIP Table",
-        "chair": "15"
+        "table": "Philippines",
+        "table-number": "Table 3",
+        "chair": "5"
     },    
     { "id": 57, "name": "Mr. Christian Jay L. Cagas", "type": "Male Peer Sponsor", "short-description": "" },
     
@@ -529,11 +529,11 @@
         "name": "Mrs. Stella Marie R. Cagas",
         "type": "Female Peer Sponsor",
         "short-description": "",
-        "table": "Nevada",
-        "table-number": "VIP Table",
-        "chair": "16"
+        "table": "Philippines",
+        "table-number": "Table 3",
+        "chair": "6",
+        "child": "Yeshua Raphael"
     },
-
     { "id": 68, "name": "Mrs. Christiannae P. Cagas", "type": "Female Peer Sponsor", "short-description": "" },
     
     {
@@ -598,7 +598,8 @@
         "short-description": "Sincere",
         "table": "Canada",
         "table-number": "Table 2",
-        "chair": "4"
+        "chair": "4",
+        "child": "Kirsten Bae"
     },
     {
         "id": 85,
@@ -741,8 +742,11 @@
     }, 
     {
         "id": 1011,
-        "name": "Junia Alianee L. Cagas",
-        "type": "Flower Girls"
+        "name": "Ms. Junia Alianee L. Cagas",
+        "type": "Flower Girls",
+        "table": "Philippines",
+        "table-number": "Table 3",
+        "chair": "4"
     },
     {
         "id": 1012,
@@ -901,13 +905,28 @@
         "id": 116,
         "name": "Ms. Elizabeth Joan Cagas",
         "type": "Guest",
-        "short-description": "Gentle"
+        "short-description": "Gentle",
+        "table": "Philippines",
+        "table-number": "Table 3",
+        "chair": "1"
     },
     {
         "id": 117,
         "name": "Mr. Luke Ethan Cagas",
         "type": "Guest",
-        "short-description": "Gentle"
+        "short-description": "Gentle",
+        "table": "Philippines",
+        "table-number": "Table 3",
+        "chair": "2"
+    },     
+    {
+        "id": 118,
+        "name": "Mrs. Fermina Lubay",
+        "type": "Guest",
+        "short-description": "Gentle",
+        "table": "Philippines",
+        "table-number": "Table 3",
+        "chair": "3"
     },     
     {
         "id": 124,
@@ -1677,5 +1696,41 @@
         "table": "Spain",
         "table-number": "Table 13",
         "chair": "6"
+    },
+    {
+        "id": 222,
+        "name": "Mr. Asunciano  Romulo",
+        "type": "Guest",
+        "short-description": "",
+        "table": "Philippines",
+        "table-number": "Table 3",
+        "chair": "7"
+    },
+    {
+        "id": 223,
+        "name": "Mrs. Judith Romulo",
+        "type": "Guest",
+        "short-description": "",
+        "table": "Philippines",
+        "table-number": "Table 3",
+        "chair": "8"
+    },
+    {
+        "id": 224,
+        "name": "Mr. Eddie Pizarras",
+        "type": "Guest",
+        "short-description": "",
+        "table": "Philippines",
+        "table-number": "Table 3",
+        "chair": "9"
+    },
+    {
+        "id": 225,
+        "name": "Mrs. Rogelia Pizarras",
+        "type": "Guest",
+        "short-description": "",
+        "table": "Philippines",
+        "table-number": "Table 3",
+        "chair": "10"
     }
 ]
