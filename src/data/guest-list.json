@@ -371,20 +371,29 @@
         "id": 50,
         "name": "Mr. Gabriel Petersen",
         "type": "Male Peer Sponsor",
-        "short-description": ""
+        "short-description": "",
+        "table": "Switzerland",
+        "table-number": "Table 8",
+        "chair": "7"
     },
 
     {
         "id": 53,
         "name": "Mr. Prince Leo B. Hampac",
         "type": "Male Peer Sponsor",
-        "short-description": ""
+        "short-description": "",
+        "table": "Switzerland",
+        "table-number": "Table 8",
+        "chair": "9"
     },    
     {
         "id": 54,
         "name": "Mr. Frian Paul A. Ayop",
         "type": "Male Peer Sponsor",
-        "short-description": ""
+        "short-description": "",
+        "table": "Singapore",
+        "table-number": "Table 13",
+        "chair": "9"
     },    
     {
         "id": 51,
@@ -409,7 +418,10 @@
         "id": 55,
         "name": "Mr. Manuel Viktor F. Salaum",
         "type": "Male Peer Sponsor",
-        "short-description": ""
+        "short-description": "",
+        "table": "Singapore",
+        "table-number": "Table 13",
+        "chair": "6"
     },    
 
     {
@@ -447,24 +459,29 @@
         "name": "Ms. Dianna Marie C. Padenal",
         "type": "Female Peer Sponsor",
         "short-description": "",
-        "table": "",
-        "table-number": "",
-        "chair": ""
+        "table": "Switzerland",
+        "table-number": "Table 1",
+        "chair": "8"
     },      
 
     {
         "id": 64,
         "name": "Mrs. Angelica L. Hampac",
         "type": "Female Peer Sponsor",
-        "short-description": ""
-
+        "short-description": "",
+        "table": "Switzerland",
+        "table-number": "Table 8",
+        "chair": "10"
     },    
 
     {
         "id": 65,
         "name": "Mrs. Alyssa Fe H. Ayop",
         "type": "Female Peer Sponsor",
-        "short-description": ""
+        "short-description": "",
+        "table": "Singapore",
+        "table-number": "Table 13",
+        "chair": "8"
     },
     {
         "id": 65,
@@ -490,9 +507,11 @@
         "id": 66.1,
         "name": "Mrs. Aimee Joy R. Salaum",
         "type": "Female Peer Sponsor",
-        "short-description": ""
+        "short-description": "",
+        "table": "Singapore",
+        "table-number": "Table 13",
+        "chair": "7"
     },    
-
     {
         "id": 66.9,
         "name": "Mrs. Phoebe L. Cabalit",
@@ -530,8 +549,8 @@
         "name": "Mr. Troy R. Besinga",
         "type": "Bestman",
         "short-description": "Genuine",
-        "table": "France",
-        "table-number": "Table 14",
+        "table": "Italy",
+        "table-number": "Table 11",
         "chair": "1"
     },  
     {
@@ -604,8 +623,8 @@
         "name": "Mr. Andy B. Lapac",
         "type": "Groomsmen",
         "short-description": "Loyal",
-        "table": "France",
-        "table-number": "Table 14",
+        "table": "Italy",
+        "table-number": "Table 11",
         "chair": "2"
     },    
 
@@ -614,8 +633,8 @@
         "name": "Mr. Fergus Harry Lubay",
         "type": "Groomsmen",
         "short-description": "Loyal",
-        "table": "France",
-        "table-number": "Table 14",
+        "table": "Italy",
+        "table-number": "Table 11",
         "chair": "6"
     },    
 
@@ -624,8 +643,8 @@
         "name": "Mr. Jeavon Anthony B. Rosco",
         "type": "Groomsmen",
         "short-description": "Loyal",
-        "table": "France",
-        "table-number": "Table 14",
+        "table": "Italy",
+        "table-number": "Table 11",
         "chair": "3"
     },    
 
@@ -634,8 +653,8 @@
         "name": "Mr. Jesfrancis L. Acedillo",
         "type": "Groomsmen",
         "short-description": "Loyal",
-        "table": "France",
-        "table-number": "Table 14",
+        "table": "Italy",
+        "table-number": "Table 11",
         "chair": "5"
     },    
 
@@ -644,8 +663,8 @@
         "name": "Mr. Marek Andre P. Efondol",
         "type": "Groomsmen",
         "short-description": "Loyal",
-        "table": "France",
-        "table-number": "Table 14",
+        "table": "Italy",
+        "table-number": "Table 11",
         "chair": "4"
     },
 
@@ -655,7 +674,7 @@
         "type": "Bridesmaid",
         "short-description": "Loyal",
         "table": "Singapore",
-        "table-number": "Table 12",
+        "table-number": "Table 13",
         "chair": "1"
     },    
     {
@@ -664,7 +683,7 @@
         "type": "Bridesmaid",
         "short-description": "Gentle",
         "table": "Spain",
-        "table-number": "Table 13",
+        "table-number": "Table 14",
         "chair": "7"
     },
     {
@@ -673,7 +692,7 @@
         "type": "Bridesmaid",
         "short-description": "Gentle",
         "table": "Spain",
-        "table-number": "Table 13",
+        "table-number": "Table 14",
         "chair": "3"
     },
     {
@@ -681,9 +700,9 @@
         "name": "Ms. Marianette B. Barimbao",
         "type": "Bridesmaid",
         "short-description": "Gentle",
-        "table": "Singapore",
-        "table-number": "Table 12",
-        "chair": "6"
+        "table": "Spain",
+        "table-number": "Table 14",
+        "chair": "8"
     }, 
 
     {
@@ -757,7 +776,7 @@
         "type": "Second Reading",
         "short-description": "Gentle",
         "table": "Vatican City",
-        "table-number": "Table 11",
+        "table-number": "Table 12",
         "chair": "1"
     },
     {
@@ -796,7 +815,7 @@
         "type": "Offertory Candle",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 5",
+        "table-number": "Table 6",
         "chair": "5"
     },
     {
@@ -805,7 +824,7 @@
         "type": "Offertory Candle",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 5",
+        "table-number": "Table 6",
         "chair": "6"
     },
     {
@@ -814,7 +833,7 @@
         "type": "Offertory Flowers",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 5",
+        "table-number": "Table 6",
         "chair": "10"
     },
     {
@@ -823,7 +842,7 @@
         "type": "Offertory Flowers",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 4",
+        "table-number": "Table 6",
         "chair": "9"
     },
     {
@@ -832,7 +851,7 @@
         "type": "Offertory Fruits",
         "short-description": "Gentle",
         "table": "Vatican City",
-        "table-number": "Table 11",
+        "table-number": "Table 12",
         "chair": "3"
     },
     {
@@ -841,7 +860,7 @@
         "type": "Offertory Fruits",
         "short-description": "Gentle",
         "table": "Vatican City",
-        "table-number": "Table 11",
+        "table-number": "Table 12",
         "chair": "4"
     },
     {
@@ -850,7 +869,7 @@
         "type": "Host & Wine",
         "short-description": "Gentle",
         "table": "Vatican City",
-        "table-number": "Table 11",
+        "table-number": "Table 12",
         "chair": "2"
     },
     {
@@ -858,9 +877,9 @@
         "name": "Mrs. Janice C. Abalos",
         "type": "Host & Wine",
         "short-description": "Gentle",
-        "table": "Singapore",
-        "table-number": "Table 12",
-        "chair": "8"
+        "table": "Spain",
+        "table-number": "Table 14",
+        "chair": "10"
     }, 
     {
         "id": 114,
@@ -946,8 +965,8 @@
         "name": "Ms. Mitzi E. Castulo",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "France",
-        "table-number": "Table 14",
+        "table": "Italy",
+        "table-number": "Table 11",
         "chair": "7"
     },
     {
@@ -955,8 +974,8 @@
         "name": "Ms. Angel Rose Tagud",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "France",
-        "table-number": "Table 14",
+        "table": "Italy",
+        "table-number": "Table 11",
         "chair": "8"
     },
     {
@@ -964,8 +983,8 @@
         "name": "Mr. Sean Jacob Yabo",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "France",
-        "table-number": "Table 14",
+        "table": "Italy",
+        "table-number": "Table 11",
         "chair": "9"
     },
     {
@@ -973,8 +992,8 @@
         "name": "Ms. Mary Claire Guillena",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "France",
-        "table-number": "Table 14",
+        "table": "Italy",
+        "table-number": "Table 11",
         "chair": "10"
     },
     {
@@ -1045,18 +1064,18 @@
         "name": "Mrs. Narcy B. Magallanes",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "",
-        "table-number": "",
-        "chair": ""
+        "table": "Vatican City",
+        "table-number": "Table 12",
+        "chair": "9"
     },
     {
         "id": 140,
         "name": "Mr. Alfonsitos Magallanes",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "",
-        "table-number": "",
-        "chair": ""
+        "table": "Vatican City",
+        "table-number": "Table 12",
+        "chair": "10"
     },
     {
         "id": 141,
@@ -1064,7 +1083,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 5",
+        "table-number": "Table 6",
         "chair": "1"
     },
     {
@@ -1073,7 +1092,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 5",
+        "table-number": "Table 6",
         "chair": "2"
     },
     {
@@ -1082,7 +1101,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 5",
+        "table-number": "Table 6",
         "chair": "3"
     },
     {
@@ -1091,7 +1110,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 5",
+        "table-number": "Table 6",
         "chair": "4"
     },
     {
@@ -1100,7 +1119,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 5",
+        "table-number": "Table 6",
         "chair": "7"
     },
     {
@@ -1109,7 +1128,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Australia",
-        "table-number": "Table 5",
+        "table-number": "Table 6",
         "chair": "8"
     },
     {
@@ -1118,7 +1137,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Netherlands",
-        "table-number": "Table 6",
+        "table-number": "Table 7",
         "chair": "1"
     },
     {
@@ -1127,7 +1146,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Netherlands",
-        "table-number": "Table 6",
+        "table-number": "Table 7",
         "chair": "2"
     },
     {
@@ -1136,7 +1155,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Netherlands",
-        "table-number": "Table 6",
+        "table-number": "Table 7",
         "chair": "3"
     },
     {
@@ -1145,7 +1164,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Netherlands",
-        "table-number": "Table 6",
+        "table-number": "Table 7",
         "chair": "4"
     },
     {
@@ -1154,7 +1173,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Netherlands",
-        "table-number": "Table 6",
+        "table-number": "Table 7",
         "chair": "5"
     },
     {
@@ -1163,7 +1182,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Netherlands",
-        "table-number": "Table 6",
+        "table-number": "Table 7",
         "chair": "6"
     },
     {
@@ -1172,7 +1191,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Netherlands",
-        "table-number": "Table 6",
+        "table-number": "Table 7",
         "chair": "7"
     },
     {
@@ -1181,7 +1200,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Netherlands",
-        "table-number": "Table 6",
+        "table-number": "Table 7",
         "chair": "8"
     },
     {
@@ -1189,9 +1208,9 @@
         "name": "Ms. Ysa Amani Ayop",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Netherlands",
-        "table-number": "Table 6",
-        "chair": "9"
+        "table": "Singapore",
+        "table-number": "Table 13",
+        "chair": "10"
     },
     {
         "id": 157,
@@ -1199,16 +1218,16 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Netherlands",
-        "table-number": "Table 6",
+        "table-number": "Table 7",
         "chair": "10"
     },
     {
         "id": 158,
-        "name": "Mrs. Sherly Omas-as",
+        "name": "Mrs. Sheryl Omas-as",
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Switzerland",
-        "table-number": "Table 7",
+        "table-number": "Table 8",
         "chair": "1"
     },
     {
@@ -1217,7 +1236,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Switzerland",
-        "table-number": "Table 7",
+        "table-number": "Table 8",
         "chair": "2"
     },
     {
@@ -1226,7 +1245,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Switzerland",
-        "table-number": "Table 7",
+        "table-number": "Table 8",
         "chair": "3"
     },
     {
@@ -1235,7 +1254,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Switzerland",
-        "table-number": "Table 7",
+        "table-number": "Table 8",
         "chair": "4"
     },
     {
@@ -1244,7 +1263,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Switzerland",
-        "table-number": "Table 7",
+        "table-number": "Table 8",
         "chair": "5"
     },
     {
@@ -1253,7 +1272,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Switzerland",
-        "table-number": "Table 7",
+        "table-number": "Table 8",
         "chair": "6"
     },
     {
@@ -1298,7 +1317,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Austria",
-        "table-number": "Table 8",
+        "table-number": "Table 9",
         "chair": "1"
     },
     {
@@ -1307,7 +1326,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Austria",
-        "table-number": "Table 8",
+        "table-number": "Table 9",
         "chair": "2"
     },
     {
@@ -1316,7 +1335,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Austria",
-        "table-number": "Table 8",
+        "table-number": "Table 9",
         "chair": "3"
     },
     {
@@ -1325,7 +1344,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Austria",
-        "table-number": "Table 8",
+        "table-number": "Table 9",
         "chair": "4"
     },
     {
@@ -1334,7 +1353,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Austria",
-        "table-number": "Table 8",
+        "table-number": "Table 9",
         "chair": "5"
     },
     {
@@ -1343,7 +1362,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Austria",
-        "table-number": "Table 8",
+        "table-number": "Table 9",
         "chair": "6"
     },
     {
@@ -1352,7 +1371,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Austria",
-        "table-number": "Table 8",
+        "table-number": "Table 9",
         "chair": "7"
     },
     {
@@ -1361,7 +1380,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Austria",
-        "table-number": "Table 8",
+        "table-number": "Table 9",
         "chair": "8"
     },
     {
@@ -1370,7 +1389,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Austria",
-        "table-number": "Table 8",
+        "table-number": "Table 9",
         "chair": "9"
     },
     {
@@ -1379,7 +1398,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Austria",
-        "table-number": "Table 8",
+        "table-number": "Table 9",
         "chair": "10"
     },
     {
@@ -1388,7 +1407,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Finland",
-        "table-number": "Table 9",
+        "table-number": "Table 10",
         "chair": "1"
     },
     {
@@ -1397,7 +1416,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Finland",
-        "table-number": "Table 9",
+        "table-number": "Table 10",
         "chair": "2"
     },
     {
@@ -1406,7 +1425,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Finland",
-        "table-number": "Table 9",
+        "table-number": "Table 10",
         "chair": "3"
     },
     {
@@ -1415,7 +1434,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Finland",
-        "table-number": "Table 9",
+        "table-number": "Table 10",
         "chair": "4"
     },
     {
@@ -1424,7 +1443,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Finland",
-        "table-number": "Table 9",
+        "table-number": "Table 10",
         "chair": "5"
     },
     {
@@ -1433,7 +1452,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Finland",
-        "table-number": "Table 9",
+        "table-number": "Table 10",
         "chair": "6"
     },
     {
@@ -1442,7 +1461,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Finland",
-        "table-number": "Table 9",
+        "table-number": "Table 10",
         "chair": "7"
     },
     {
@@ -1451,7 +1470,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Finland",
-        "table-number": "Table 9",
+        "table-number": "Table 10",
         "chair": "8"
     },
     {
@@ -1460,7 +1479,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Finland",
-        "table-number": "Table 9",
+        "table-number": "Table 10",
         "chair": "9"
     },
     {
@@ -1469,7 +1488,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Finland",
-        "table-number": "Table 9",
+        "table-number": "Table 10",
         "chair": "10"
     },
     {
@@ -1477,8 +1496,8 @@
         "name": "Mr. Ervin Cruz",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Italy",
-        "table-number": "Table 10",
+        "table": "France",
+        "table-number": "Table 15",
         "chair": "1"
     },
     {
@@ -1486,8 +1505,8 @@
         "name": "Ms. Hannah R. Besinga",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Italy",
-        "table-number": "Table 10",
+        "table": "France",
+        "table-number": "Table 15",
         "chair": "2"
     },
     {
@@ -1495,8 +1514,8 @@
         "name": "Mr. Chirlito M. Acosta",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Italy",
-        "table-number": "Table 10",
+        "table": "France",
+        "table-number": "Table 15",
         "chair": "3"
     },
     {
@@ -1504,8 +1523,8 @@
         "name": "Ms. April Jane Gam",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Italy",
-        "table-number": "Table 10",
+        "table": "France",
+        "table-number": "Table 15",
         "chair": "4"
     },
     {
@@ -1513,8 +1532,8 @@
         "name": "Mr. Arvin Bicoy",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Italy",
-        "table-number": "Table 10",
+        "table": "France",
+        "table-number": "Table 15",
         "chair": "5"
     },
     {
@@ -1522,8 +1541,8 @@
         "name": "Mr. Augustus Inting",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Italy",
-        "table-number": "Table 10",
+        "table": "France",
+        "table-number": "Table 15",
         "chair": "6"
     },
     {
@@ -1531,8 +1550,8 @@
         "name": "Mr. Jhower Israel",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Italy",
-        "table-number": "Table 10",
+        "table": "France",
+        "table-number": "Table 15",
         "chair": "7"
     },
     {
@@ -1540,8 +1559,8 @@
         "name": "Mr. Daryl Darunday",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Italy",
-        "table-number": "Table 10",
+        "table": "France",
+        "table-number": "Table 15",
         "chair": "8"
     },
     {
@@ -1549,8 +1568,8 @@
         "name": "Ms. Kisselle R. Campecino",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Italy",
-        "table-number": "Table 10",
+        "table": "France",
+        "table-number": "Table 15",
         "chair": "9"
     },
     {
@@ -1559,7 +1578,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Vatican City",
-        "table-number": "Table 11",
+        "table-number": "Table 12",
         "chair": "5"
     },
     {
@@ -1568,7 +1587,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Vatican City",
-        "table-number": "Table 11",
+        "table-number": "Table 12",
         "chair": "6"
     },
     {
@@ -1577,7 +1596,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Vatican City",
-        "table-number": "Table 11",
+        "table-number": "Table 12",
         "chair": "7"
     },
     {
@@ -1586,7 +1605,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Vatican City",
-        "table-number": "Table 11",
+        "table-number": "Table 12",
         "chair": "8"
     },
     {
@@ -1595,7 +1614,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Singapore",
-        "table-number": "Table 12",
+        "table-number": "Table 13",
         "chair": "2"
     },
     {
@@ -1604,7 +1623,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Singapore",
-        "table-number": "Table 12",
+        "table-number": "Table 13",
         "chair": "3"
     },
     {
@@ -1613,7 +1632,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Singapore",
-        "table-number": "Table 12",
+        "table-number": "Table 13",
         "chair": "4"
     }, 
     {
@@ -1622,7 +1641,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Singapore",
-        "table-number": "Table 12",
+        "table-number": "Table 13",
         "chair": "5"
     }, 
     {
@@ -1630,9 +1649,9 @@
         "name": "Ms. Crystal Jane Merencillo",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Singapore",
-        "table-number": "Table 12",
-        "chair": "7"
+        "table": "Spain",
+        "table-number": "Table 14",
+        "chair": "9"
     },
     {
         "id": 206,
@@ -1640,7 +1659,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Spain",
-        "table-number": "Table 13",
+        "table-number": "Table 14",
         "chair": "1"
     },
     {
@@ -1649,7 +1668,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Spain",
-        "table-number": "Table 13",
+        "table-number": "Table 14",
         "chair": "2"
     },
     {
@@ -1658,7 +1677,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Spain",
-        "table-number": "Table 13",
+        "table-number": "Table 14",
         "chair": "4"
     },
     {
@@ -1667,7 +1686,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Spain",
-        "table-number": "Table 13",
+        "table-number": "Table 14",
         "chair": "5"
     },
     {
@@ -1676,7 +1695,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Spain",
-        "table-number": "Table 13",
+        "table-number": "Table 14",
         "chair": "6"
     },
     {
