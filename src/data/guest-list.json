@@ -416,7 +416,10 @@
         "id": 55,
         "name": "Mr. George Paul Cabalit",
         "type": "Male Peer Sponsor",
-        "short-description": ""
+        "short-description": "",
+        "table": "Hongkong",
+        "table-number": "Table 5",
+        "chair": "9"
     },
         
     {
@@ -495,9 +498,9 @@
         "name": "Mrs. Phoebe L. Cabalit",
         "type": "Female Peer Sponsor",
         "short-description": "",
-        "table": "Nevada",
-        "table-number": "VIP Table",
-        "chair": "14"
+        "table": "Hongkong",
+        "table-number": "Table 5",
+        "chair": "10"
     },
     
     {
@@ -689,7 +692,7 @@
         "type": "Bridesmaid",
         "short-description": "Loyal",
         "table": "Hongkong",
-        "table-number": "Table 4",
+        "table-number": "Table 5",
         "chair": "1"
     },    
     {
@@ -980,7 +983,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Hongkong",
-        "table-number": "Table 4",
+        "table-number": "Table 5",
         "chair": "2"
     },
     {
@@ -989,7 +992,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Hongkong",
-        "table-number": "Table 4",
+        "table-number": "Table 5",
         "chair": "3"
     },
      {
@@ -998,7 +1001,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Hongkong",
-        "table-number": "Table 4",
+        "table-number": "Table 5",
         "chair": "4"
     },
     {
@@ -1007,7 +1010,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Hongkong",
-        "table-number": "Table 4",
+        "table-number": "Table 5",
         "chair": "5"
     },
     {
@@ -1016,7 +1019,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Hongkong",
-        "table-number": "Table 4",
+        "table-number": "Table 5",
         "chair": "6"
     },
     {
@@ -1025,7 +1028,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Hongkong",
-        "table-number": "Table 4",
+        "table-number": "Table 5",
         "chair": "7"
     },
     {
@@ -1034,7 +1037,7 @@
         "type": "Guest",
         "short-description": "Gentle",
         "table": "Hongkong",
-        "table-number": "Table 4",
+        "table-number": "Table 5",
         "chair": "8"
     },
     {
@@ -1042,18 +1045,18 @@
         "name": "Mrs. Narcy B. Magallanes",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Hongkong",
-        "table-number": "Table 4",
-        "chair": "9"
+        "table": "",
+        "table-number": "",
+        "chair": ""
     },
     {
         "id": 140,
         "name": "Mr. Alfonsitos Magallanes",
         "type": "Guest",
         "short-description": "Gentle",
-        "table": "Hongkong",
-        "table-number": "Table 4",
-        "chair": "10"
+        "table": "",
+        "table-number": "",
+        "chair": ""
     },
     {
         "id": 141,
